@@ -15373,6 +15373,2414 @@
       "assignedSeason": 1,
       "assignedWeek": 5,
       "university": "hoenn-dewford-university"
+    },
+    "p2197": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-floaroma-state-university"
+    },
+    "p2198": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2199": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2200": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-geosenge-university"
+    },
+    "p2201": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuji-university"
+    },
+    "p2202": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-wyndon-international-university"
+    },
+    "p2203": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-vermilion-metropolitan-university"
+    },
+    "p2204": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-snowpoint"
+    },
+    "p2205": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2206": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-rowan-university"
+    },
+    "p2207": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-sunyshore"
+    },
+    "p2208": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2209": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-north-orre-university"
+    },
+    "p2210": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-violet-state-university"
+    },
+    "p2211": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-sonia-university"
+    },
+    "p2212": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2213": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-mossdeep"
+    },
+    "p2214": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-goldenrod"
+    },
+    "p2215": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-malie-state-university"
+    },
+    "p2216": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-cascarrafa"
+    },
+    "p2217": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-magnolia-university"
+    },
+    "p2218": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-sycamore-university"
+    },
+    "p2219": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-ecruteak"
+    },
+    "p2220": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lilycove"
+    },
+    "p2221": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-joseph-stone-university"
+    },
+    "p2222": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-couriway-university"
+    },
+    "p2223": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-stow-on-side-state-university"
+    },
+    "p2224": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-iki-state-university"
+    },
+    "p2225": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-po-state-university"
+    },
+    "p2226": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-driftveil"
+    },
+    "p2227": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-coumarine-coastal-university"
+    },
+    "p2228": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-anistar"
+    },
+    "p2229": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-magnolia-university"
+    },
+    "p2230": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cerulean"
+    },
+    "p2231": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-east-kalos-university"
+    },
+    "p2232": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lilycove"
+    },
+    "p2233": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-canalave"
+    },
+    "p2234": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-couriway-university"
+    },
+    "p2235": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-icirrus-university"
+    },
+    "p2236": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-violet-state-university"
+    },
+    "p2237": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-central-sinnoh"
+    },
+    "p2238": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-blackthorn-state-university"
+    },
+    "p2239": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-malie-state-university"
+    },
+    "p2240": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-dewford-university"
+    },
+    "p2241": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-gateon-state-university"
+    },
+    "p2242": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-goldenrod-state-university"
+    },
+    "p2243": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-new-bark-university"
+    },
+    "p2244": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-west-galar-university"
+    },
+    "p2245": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-oreburgh-state-university"
+    },
+    "p2246": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-accumula-state-university"
+    },
+    "p2247": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2248": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2249": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-heahea-state-university"
+    },
+    "p2250": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-hearthome"
+    },
+    "p2251": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-clavell-university"
+    },
+    "p2252": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-pastoria"
+    },
+    "p2253": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-blackthorn-state-university"
+    },
+    "p2254": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-fortree"
+    },
+    "p2255": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2256": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2257": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-konikoni-state-university"
+    },
+    "p2258": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2259": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-pewter"
+    },
+    "p2260": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-new-bark-university"
+    },
+    "p2261": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-southwest-paldea-university"
+    },
+    "p2262": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-viridian-state-university"
+    },
+    "p2263": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2264": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-oreburgh-state-university"
+    },
+    "p2265": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-lavender-forest-university"
+    },
+    "p2266": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-cyllage"
+    },
+    "p2267": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-cherrygrove"
+    },
+    "p2268": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-sycamore-university"
+    },
+    "p2269": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-jubilife-technical-university"
+    },
+    "p2270": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-striaton-state-university"
+    },
+    "p2271": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2272": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-seafolk-state-university"
+    },
+    "p2273": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2274": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2275": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-mistralton-state-university"
+    },
+    "p2276": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuji-university"
+    },
+    "p2277": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2278": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-veilstone"
+    },
+    "p2279": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-turo-university"
+    },
+    "p2280": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-shalour-military-academy"
+    },
+    "p2281": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-artazon-state-university"
+    },
+    "p2282": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-olivine"
+    },
+    "p2283": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuji-university"
+    },
+    "p2284": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-hearthome"
+    },
+    "p2285": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-sunyshore-state-university"
+    },
+    "p2286": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-west-galar-university"
+    },
+    "p2287": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-south-kalos-university"
+    },
+    "p2288": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-cherrygrove-technical-university"
+    },
+    "p2289": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-geosenge-university"
+    },
+    "p2290": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-anistar"
+    },
+    "p2291": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-azalea-university"
+    },
+    "p2292": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-magnolia-university"
+    },
+    "p2293": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-verdanturf-university"
+    },
+    "p2294": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-oreburgh-state-university"
+    },
+    "p2295": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-stow-on-side-state-university"
+    },
+    "p2296": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-goldenrod-state-university"
+    },
+    "p2297": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-sonia-university"
+    },
+    "p2298": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-mauville-aandm-university"
+    },
+    "p2299": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-sootopolis-state-university"
+    },
+    "p2300": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-central-sinnoh"
+    },
+    "p2301": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-mauville-aandm-university"
+    },
+    "p2302": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2303": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-verdanturf-university"
+    },
+    "p2304": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-celadon-metropolitan-university"
+    },
+    "p2305": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-saffron-institute-of-technology"
+    },
+    "p2306": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2307": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-cerulean-state-university"
+    },
+    "p2308": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-state-university"
+    },
+    "p2309": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-seafolk-state-university"
+    },
+    "p2310": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-solaceon-university"
+    },
+    "p2311": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-ever-grande-university"
+    },
+    "p2312": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lavaridge"
+    },
+    "p2313": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-lumiose-metropolitan-university"
+    },
+    "p2314": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-west-galar-university"
+    },
+    "p2315": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-south-paldea-university"
+    },
+    "p2316": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-zapapico"
+    },
+    "p2317": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-blackthorn"
+    },
+    "p2318": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-pewter"
+    },
+    "p2319": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-castelia"
+    },
+    "p2320": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-malie-state-university"
+    },
+    "p2321": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-rustboro"
+    },
+    "p2322": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-elm-university"
+    },
+    "p2323": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-olivine"
+    },
+    "p2324": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-hearthome"
+    },
+    "p2325": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2326": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-viridian-state-university"
+    },
+    "p2327": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-clavell-university"
+    },
+    "p2328": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-mesagoza-state-university"
+    },
+    "p2329": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-turffield-state-university"
+    },
+    "p2330": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-malie-state-university"
+    },
+    "p2331": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2332": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2333": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-vermilion"
+    },
+    "p2334": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-state-university"
+    },
+    "p2335": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lilycove"
+    },
+    "p2336": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-floaroma-state-university"
+    },
+    "p2337": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-west-unova-university"
+    },
+    "p2338": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cerulean"
+    },
+    "p2339": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-vermilion-metropolitan-university"
+    },
+    "p2340": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2341": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-north-kalos-university"
+    },
+    "p2342": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-mistralton-state-university"
+    },
+    "p2343": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-ecruteak-state-university"
+    },
+    "p2344": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-coumarine-coastal-university"
+    },
+    "p2345": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-celadon-metropolitan-university"
+    },
+    "p2346": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-shalour-military-academy"
+    },
+    "p2347": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-iki-state-university"
+    },
+    "p2348": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-striaton-state-university"
+    },
+    "p2349": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-rowan-university"
+    },
+    "p2350": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-anistar"
+    },
+    "p2351": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-blackthorn"
+    },
+    "p2352": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-celadon"
+    },
+    "p2353": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-iki-state-university"
+    },
+    "p2354": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-nacrene"
+    },
+    "p2355": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-north-kalos-university"
+    },
+    "p2356": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-azalea-university"
+    },
+    "p2357": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-gateon"
+    },
+    "p2358": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-nuvema-state-university"
+    },
+    "p2359": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lavaridge"
+    },
+    "p2360": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-lumiose-metropolitan-university"
+    },
+    "p2361": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-ballonlea-state-university"
+    },
+    "p2362": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-shalour-military-academy"
+    },
+    "p2363": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-mauville-aandm-university"
+    },
+    "p2364": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-fortree"
+    },
+    "p2365": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-cyllage"
+    },
+    "p2366": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-slateport"
+    },
+    "p2367": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-levincia-technical-university"
+    },
+    "p2368": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-north-kalos-university"
+    },
+    "p2369": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-coumarine-coastal-university"
+    },
+    "p2370": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-hauoli-state-university"
+    },
+    "p2371": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuchsia-state-university"
+    },
+    "p2372": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-goldenrod"
+    },
+    "p2373": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-mesagoza-state-university"
+    },
+    "p2374": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-agate-state-university"
+    },
+    "p2375": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-east-kalos-university"
+    },
+    "p2376": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2377": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-po-state-university"
+    },
+    "p2378": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-opelucid"
+    },
+    "p2379": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-medali"
+    },
+    "p2380": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-verdanturf-university"
+    },
+    "p2381": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-shalour-military-academy"
+    },
+    "p2382": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-university-of-hulbury"
+    },
+    "p2383": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-veilstone"
+    },
+    "p2384": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-pyrite"
+    },
+    "p2385": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-verdanturf-university"
+    },
+    "p2386": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-montenevera-state-university"
+    },
+    "p2387": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-gateon"
+    },
+    "p2388": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-vermilion"
+    },
+    "p2389": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-north-orre-university"
+    },
+    "p2390": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-oreburgh-state-university"
+    },
+    "p2391": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-gateon"
+    },
+    "p2392": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-veilstone"
+    },
+    "p2393": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-seafolk-state-university"
+    },
+    "p2394": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-metropolitan-university"
+    },
+    "p2395": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-pewter-college"
+    },
+    "p2396": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-sunyshore"
+    },
+    "p2397": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2398": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-sunyshore-state-university"
+    },
+    "p2399": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-mid-galar-state-university"
+    },
+    "p2400": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-ever-grande-university"
+    },
+    "p2401": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-medali"
+    },
+    "p2402": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-saffron-institute-of-technology"
+    },
+    "p2403": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-striaton-state-university"
+    },
+    "p2404": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-cascarrafa"
+    },
+    "p2405": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-stow-on-side-state-university"
+    },
+    "p2406": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lilycove"
+    },
+    "p2407": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-slateport"
+    },
+    "p2408": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-sunyshore"
+    },
+    "p2409": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-canalave"
+    },
+    "p2410": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-bill-institute"
+    },
+    "p2411": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-mossdeep"
+    },
+    "p2412": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-hauoli-state-university"
+    },
+    "p2413": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cinnabar"
+    },
+    "p2414": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-clavell-university"
+    },
+    "p2415": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-snowbelle"
+    },
+    "p2416": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-medali"
+    },
+    "p2417": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cerulean"
+    },
+    "p2418": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-seafolk-state-university"
+    },
+    "p2419": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-north-orre-university"
+    },
+    "p2420": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-floaroma-state-university"
+    },
+    "p2421": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-dewford-university"
+    },
+    "p2422": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-west-unova-university"
+    },
+    "p2423": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-virbank"
+    },
+    "p2424": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-petalburg-university"
+    },
+    "p2425": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-zapapico"
+    },
+    "p2426": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-sootopolis-state-university"
+    },
+    "p2427": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-iki-state-university"
+    },
+    "p2428": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-snowbelle"
+    },
+    "p2429": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-goldenrod"
+    },
+    "p2430": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-east-unova-university"
+    },
+    "p2431": {
+      "nature": "Quiet",
+      "voice": "few words, thoughtful, observant",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2432": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-anistar"
+    },
+    "p2433": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cerulean"
+    },
+    "p2434": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-solaceon-university"
+    },
+    "p2435": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-oreburgh-state-university"
+    },
+    "p2436": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuchsia-state-university"
+    },
+    "p2437": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-sycamore-university"
+    },
+    "p2438": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cinnabar"
+    },
+    "p2439": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-santalune"
+    },
+    "p2440": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-turffield-state-university"
+    },
+    "p2441": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-mesagoza-state-university"
+    },
+    "p2442": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-gateon"
+    },
+    "p2443": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-lumiose-metropolitan-university"
+    },
+    "p2444": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-north-kalos-university"
+    },
+    "p2445": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-sunyshore"
+    },
+    "p2446": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-vermilion"
+    },
+    "p2447": {
+      "nature": "Hardy",
+      "voice": "steady, resilient, practical",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-hearthome"
+    },
+    "p2448": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-joseph-stone-university"
+    },
+    "p2449": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-dewford-university"
+    },
+    "p2450": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-shalour-military-academy"
+    },
+    "p2451": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-metropolitan-university"
+    },
+    "p2452": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-driftveil"
+    },
+    "p2453": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-rustboro"
+    },
+    "p2454": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-cyllage"
+    },
+    "p2455": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-mossdeep"
+    },
+    "p2456": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-po-state-university"
+    },
+    "p2457": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-north-orre-university"
+    },
+    "p2458": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-saffron-institute-of-technology"
+    },
+    "p2459": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-solaceon-university"
+    },
+    "p2460": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cinnabar"
+    },
+    "p2461": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-floaroma-state-university"
+    },
+    "p2462": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-agate-state-university"
+    },
+    "p2463": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-lavender-forest-university"
+    },
+    "p2464": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-lavender-forest-university"
+    },
+    "p2465": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-celadon"
+    },
+    "p2466": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-couriway-university"
+    },
+    "p2467": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-goldenrod-metropolitan-university"
+    },
+    "p2468": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-po-state-university"
+    },
+    "p2469": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-wedgehurst-state-university"
+    },
+    "p2470": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-violet-state-university"
+    },
+    "p2471": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-ecruteak-state-university"
+    },
+    "p2472": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-goldenrod-metropolitan-university"
+    },
+    "p2473": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-turo-university"
+    },
+    "p2474": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-olivine"
+    },
+    "p2475": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-sycamore-university"
+    },
+    "p2476": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-malie-state-university"
+    },
+    "p2477": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-santalune"
+    },
+    "p2478": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-canalave"
+    },
+    "p2479": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-pastoria"
+    },
+    "p2480": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-pewter"
+    },
+    "p2481": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-east-unova-university"
+    },
+    "p2482": {
+      "nature": "Lonely",
+      "voice": "self-reliant, reflective, guarded",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2483": {
+      "nature": "Serious",
+      "voice": "precise, task-focused, no jokes",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-vermilion"
+    },
+    "p2484": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-metropolitan-university"
+    },
+    "p2485": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-coumarine-coastal-university"
+    },
+    "p2486": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2487": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-university-of-central-sinnoh"
+    },
+    "p2488": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-southwest-paldea-university"
+    },
+    "p2489": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-verdanturf-university"
+    },
+    "p2490": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-cerulean-state-university"
+    },
+    "p2491": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-kurt-polytechnic-institute"
+    },
+    "p2492": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-cianwood"
+    },
+    "p2493": {
+      "nature": "Timid",
+      "voice": "soft-spoken, cautious, credits others",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-university-of-cyllage"
+    },
+    "p2494": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-celestic-university"
+    },
+    "p2495": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-turo-university"
+    },
+    "p2496": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-vermilion-metropolitan-university"
+    },
+    "p2497": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-petalburg-university"
+    },
+    "p2498": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-university-of-lavaridge"
+    },
+    "p2499": {
+      "nature": "Mild",
+      "voice": "warm, measured, understated",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-south-kalos-university"
+    },
+    "p2500": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "paldea-university-of-levincia"
+    },
+    "p2501": {
+      "nature": "Gentle",
+      "voice": "considerate, supportive, respectful",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-iki-state-university"
+    },
+    "p2502": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2503": {
+      "nature": "Hasty",
+      "voice": "quick, eager, impatient to improve",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-university-of-agate"
+    },
+    "p2504": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-bill-institute"
+    },
+    "p2505": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-phenac-air-academy"
+    },
+    "p2506": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-mistralton-state-university"
+    },
+    "p2507": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-ecruteak-state-university"
+    },
+    "p2508": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-wedgehurst-state-university"
+    },
+    "p2509": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-blackthorn"
+    },
+    "p2510": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-wedgehurst-state-university"
+    },
+    "p2511": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "orre-pyrite-school-of-mines"
+    },
+    "p2512": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-violet"
+    },
+    "p2513": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-sootopolis-state-university"
+    },
+    "p2514": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-fallarbor-state-university"
+    },
+    "p2515": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-west-unova-university"
+    },
+    "p2516": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-university-of-hulbury"
+    },
+    "p2517": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-joseph-stone-university"
+    },
+    "p2518": {
+      "nature": "Calm",
+      "voice": "composed, reassuring, perspective",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-lumiose-metropolitan-university"
+    },
+    "p2519": {
+      "nature": "Adamant",
+      "voice": "stubborn, decisive, refuses excuses",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-blackthorn-state-university"
+    },
+    "p2520": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-university-of-castelia"
+    },
+    "p2521": {
+      "nature": "Naughty",
+      "voice": "mischievous, cheeky, enjoys rivalry",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-sycamore-university"
+    },
+    "p2522": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-cherrygrove"
+    },
+    "p2523": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-fuji-university"
+    },
+    "p2524": {
+      "nature": "Lax",
+      "voice": "easygoing, informal, low drama",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-university-of-cinnabar"
+    },
+    "p2525": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-blackthorn"
+    },
+    "p2526": {
+      "nature": "Careful",
+      "voice": "deliberate, detail-minded, qualified claims",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "galar-turffield-state-university"
+    },
+    "p2527": {
+      "nature": "Bold",
+      "voice": "assertive, confident, embraces pressure",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-celestic-university"
+    },
+    "p2528": {
+      "nature": "Jolly",
+      "voice": "upbeat, energetic, inclusive",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-elm-university"
+    },
+    "p2529": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-hauoli-state-university"
+    },
+    "p2530": {
+      "nature": "Naive",
+      "voice": "earnest, optimistic, transparent",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "sinnoh-hearthome-state-university"
+    },
+    "p2531": {
+      "nature": "Relaxed",
+      "voice": "unhurried, wry, unflustered",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-seafolk-state-university"
+    },
+    "p2532": {
+      "nature": "Docile",
+      "voice": "agreeable, coachable, team-first",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kalos-east-kalos-university"
+    },
+    "p2533": {
+      "nature": "Bashful",
+      "voice": "reserved, uncomfortable with praise",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-kurt-polytechnic-institute"
+    },
+    "p2534": {
+      "nature": "Rash",
+      "voice": "impulsive, blunt, bold declarations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-east-unova-university"
+    },
+    "p2535": {
+      "nature": "Brave",
+      "voice": "fearless, direct, accepts responsibility",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "hoenn-fallarbor-state-university"
+    },
+    "p2536": {
+      "nature": "Impish",
+      "voice": "playful, teasing, enjoys disruption",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "alola-heahea-state-university"
+    },
+    "p2537": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-accumula-state-university"
+    },
+    "p2538": {
+      "nature": "Modest",
+      "voice": "self-effacing, credits teammates",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "kanto-vermilion-metropolitan-university"
+    },
+    "p2539": {
+      "nature": "Quirky",
+      "voice": "offbeat metaphors, unexpected observations",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "unova-central-unova-university"
+    },
+    "p2540": {
+      "nature": "Sassy",
+      "voice": "sharp wit, proud, lightly confrontational",
+      "assignedSeason": 2,
+      "assignedWeek": 0,
+      "university": "johto-university-of-olivine"
     }
   }
 }

@@ -14,14 +14,25 @@ assert(editions.length,'No editions');fs.mkdirSync(out,{recursive:true});fs.cpSy
 const shell=fs.readFileSync(path.join(root,'web/index.html'),'utf8'),archive={schema:1,editions:[]};let articles=0;
 for(const {data}of editions){audit(data);assert.equal(data.editions.length,1);const e=data.editions[0],rel=`editions/season-${e.season}/week-${e.week}.json`,dest=path.join(out,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,JSON.stringify(data)+'\n');
  if(e.season===latest.season&&e.week===latest.week)fs.writeFileSync(path.join(out,'edition.json'),JSON.stringify(data)+'\n');
- archive.editions.push({season:e.season,week:e.week,title:`Season ${e.season} · Week ${e.week}`,file:rel,articles:e.articles.map(({id,title,type,author,teams,wordCount})=>({id,title,type,author,teams,wordCount}))});
+ archive.editions.push({season:e.season,week:e.week,title:`Season ${e.season} · ${e.week===0?'Preseason':'Week '+e.week}`,file:rel,articles:e.articles.map(({id,title,type,author,teams,wordCount})=>({id,title,type,author,teams,wordCount}))});
  for(const a of e.articles){assert(/^[a-z0-9-]+$/.test(a.id));const target=path.join(out,`articles/s${e.season}/w${e.week}/${a.id}.html`);let html=shell.replace('<head>','<head><base href="../../../">').replace('<body>',`<body data-page="article" data-article="${escape(a.id)}" data-season="${e.season}" data-week="${e.week}">`).replace(/<title>.*?<\/title>/,`<title>${escape(a.title)} | PSPN</title>`).replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${escape(a.dek)}"><meta property="og:title" content="${escape(a.title)}"><meta property="og:description" content="${escape(a.dek)}"><meta property="og:type" content="article">`);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);articles++;}
 }
 assert(fs.existsSync(path.join(out,'edition.json')),'Latest edition is missing');archive.editions.sort((a,b)=>b.season-a.season||b.week-a.week);fs.writeFileSync(path.join(out,'archive.json'),JSON.stringify(archive,null,2)+'\n');fs.writeFileSync(path.join(out,'.nojekyll'),'');
 const current=read(path.join(out,'edition.json')),e=current.editions[0];assert.equal(e.articles.filter(a=>a.type==='recap').length,e.stories.length);if(e.week>=5)assert(e.articles.every(a=>a.art?.src),'Every current article requires bound cover artwork');assert(e.articles.filter(a=>a.type==='recap').every(a=>a.wordCount>=(e.week>=5?800:1300)),'Featured recaps must be complete');
 // Michael's S1 W21 commission replaces rankings, columns and the separate slate
 // article with five individual Bowl previews, led by Tessa's neutral analysis.
-if(e.season===1&&e.week===21){
+if(e.season===2&&e.week===0){
+ const previews=e.articles.filter(a=>a.id.startsWith('preview-'));
+ assert.equal(e.articles.length,16);
+ assert.equal(e.articles[0].id,'season-preview');
+ assert.deepEqual(new Set(previews.map(a=>a.teams[0])),new Set(e.clubhouse));
+ assert.equal(previews.length,9);
+ assert(previews.every(a=>a.wordCount>=1400 && a.wordCount<=1650));
+ assert.equal(e.articles.filter(a=>a.type==='column').length,3);
+ assert.equal(e.articles.find(a=>a.type==='power').rankings.length,32);
+ assert(e.articles.every(a=>a.art?.src && a.art?.alt));
+ assert.equal(e.nextGames.length,0);
+}else if(e.season===1&&e.week===21){
  const previews=e.articles.filter(a=>/^feature-indigo-/.test(a.id));
  assert.equal(e.articles.length,9);assert.equal(previews.length,5);
  assert.deepEqual(new Set(previews.map(a=>a.author)),new Set(['mara-voss','ellis-quill','dorian-pike','rowan-vale','tessa-wren']));
@@ -41,7 +52,7 @@ if(e.season===1&&e.week===21){
  const ranked=e.articles.find(a=>a.type==='power')?.rankings;assert(ranked,'Power ranking is required');
  if(e.week>=19&&e.nextGames.length){const remaining=new Set(e.nextGames.flatMap(g=>[g.home,g.away]));assert.deepEqual(new Set(ranked.map(r=>r.team)),remaining,'Postseason ranking must cover every remaining team once');assert.equal(ranked.length,remaining.size);}else assert.equal(ranked.length,32);
 }
-if(!(e.season===1&&e.week===22))assert(e.articles.some(a=>a.type==='preview'&&a.matchups.length===e.nextGames.length));assert(e.articles.some(a=>a.type==='draft'));assert(e.predictions.every(g=>g.picks.length===5));
+if(e.week!==0&&!(e.season===1&&e.week===22))assert(e.articles.some(a=>a.type==='preview'&&a.matchups.length===e.nextGames.length));assert(e.articles.some(a=>a.type==='draft'));assert(e.predictions.every(g=>g.picks.length===5));
 for(const {data}of editions){const str=JSON.stringify(data);for(const m of str.matchAll(/assets\/[a-zA-Z0-9/._-]+\.(?:svg|png|webp|jpg)/g))assert(fs.existsSync(path.join(out,m[0])),`Missing asset ${m[0]}`);}
 assert(!fs.readFileSync(path.join(out,'news.js'),'utf8').includes('fetch(\'/'),'Paths must work below a Pages repository prefix');
 const canon=read(path.join(root,'content/canon/characters.json')),schools=read(path.join(root,'content/canon/universities.json')).conferences.flatMap(c=>c.schools.map(s=>s.id));assert.equal(new Set(schools).size,136);assert(Object.values(canon.players).every(p=>schools.includes(p.university)&&p.nature));

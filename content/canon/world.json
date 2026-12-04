@@ -10,11 +10,15 @@
     "rustboro",
     "ecruteak",
     "goldenrod",
-    "saffron"
+    "saffron",
+    "veilstone",
+    "fortree",
+    "blackthorn"
   ],
   "displayNames": {
     "ecruteak": "Lavender Wails",
-    "rustboro": "Rustboro Stone"
+    "rustboro": "Rustboro Stone",
+    "veilstone": "Jubilife Jaguars"
   },
   "coaches": {
     "mossdeep": "Michael Dorrill",
@@ -22,7 +26,10 @@
     "rustboro": "Tyler Scarboro",
     "ecruteak": "Travis Scarboro",
     "goldenrod": "Connor McLarren",
-    "saffron": "Trent Scarboro"
+    "saffron": "Trent Scarboro",
+    "veilstone": "Wilson Brantley",
+    "fortree": "Kameron Doughty",
+    "blackthorn": "Samuel Kawell"
   },
   "authors": [
     {
@@ -311,5 +318,17 @@
       "voice": "Write earnest, specific loyalty, shared responsibility and emotional stakes. Let vulnerability and resolve coexist; any claimed aggressive decision must come from the game record.",
       "evidence": "Use verified game events and the existing authorized fictional interview convention. Borrow temperament; develop an original league character without importing real quotations, biography, catchphrases or unsupported events."
     }
+  },
+  "franchiseHistory": {
+    "veilstone": {
+      "formerName": "Veilstone Fists",
+      "currentName": "Jubilife Jaguars",
+      "effectiveSeason": 2,
+      "relocation": "Veilstone declined to fund a new stadium. The franchise moved to Jubilife before Season 2."
+    }
+  },
+  "coachPortraits": {
+    "mossdeep": "portraits/michael-dorrill.webp",
+    "veilstone": "portraits/wilson-brantley.webp"
   }
 }

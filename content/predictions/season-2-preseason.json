@@ -1,0 +1,155 @@
+{
+  "season": 2,
+  "week": 0,
+  "article": "season-preview",
+  "ballots": [
+    {
+      "type": "table",
+      "title": "Season 2 division winners",
+      "columns": [
+        "Division",
+        "Rowan",
+        "Mara",
+        "Ellis",
+        "Dorian",
+        "Tessa"
+      ],
+      "description": "",
+      "rows": [
+        {
+          "cells": [
+            "Kanto West",
+            "Cinnabar",
+            "Cinnabar",
+            "Cinnabar",
+            "Cinnabar",
+            "Cinnabar"
+          ]
+        },
+        {
+          "cells": [
+            "Kanto East",
+            "Saffron",
+            "Saffron",
+            "Saffron",
+            "Saffron",
+            "Saffron"
+          ]
+        },
+        {
+          "cells": [
+            "Johto West",
+            "Mt. Silver",
+            "Mt. Silver",
+            "Mt. Silver",
+            "Mt. Silver",
+            "Mt. Silver"
+          ]
+        },
+        {
+          "cells": [
+            "Johto East",
+            "Blackthorn",
+            "Blackthorn",
+            "Lavender",
+            "Blackthorn",
+            "Lavender"
+          ]
+        },
+        {
+          "cells": [
+            "Hoenn West",
+            "Dewford",
+            "Dewford",
+            "Petalburg",
+            "Rustboro",
+            "Dewford"
+          ]
+        },
+        {
+          "cells": [
+            "Hoenn East",
+            "Mossdeep",
+            "Mossdeep",
+            "Mossdeep",
+            "Mossdeep",
+            "Mossdeep"
+          ]
+        },
+        {
+          "cells": [
+            "Sinnoh West",
+            "Canalave",
+            "Eterna",
+            "Eterna",
+            "Canalave",
+            "Eterna"
+          ]
+        },
+        {
+          "cells": [
+            "Sinnoh East",
+            "Sunyshore",
+            "Sunyshore",
+            "Sunyshore",
+            "Sunyshore",
+            "Sunyshore"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Five paths to the Indigo Bowl",
+      "columns": [
+        "Writer",
+        "Kanto–Johto championship",
+        "Hoenn–Sinnoh championship",
+        "Indigo Bowl"
+      ],
+      "description": "",
+      "rows": [
+        {
+          "cells": [
+            "Rowan Vale",
+            "Saffron over Mt. Silver",
+            "Mossdeep over Dewford",
+            "Saffron 27, Mossdeep 20"
+          ]
+        },
+        {
+          "cells": [
+            "Mara Voss",
+            "Saffron over Blackthorn",
+            "Mossdeep over Petalburg",
+            "Mossdeep 27, Saffron 24"
+          ]
+        },
+        {
+          "cells": [
+            "Ellis Quill",
+            "Lavender over Saffron",
+            "Sunyshore over Mossdeep",
+            "Sunyshore 23, Lavender 20"
+          ]
+        },
+        {
+          "cells": [
+            "Dorian Pike",
+            "Mt. Silver over Saffron",
+            "Sunyshore over Rustboro",
+            "Mt. Silver 31, Sunyshore 21"
+          ]
+        },
+        {
+          "cells": [
+            "Tessa Wren",
+            "Saffron over Mt. Silver",
+            "Sunyshore over Mossdeep",
+            "Sunyshore 24, Saffron 20"
+          ]
+        }
+      ]
+    }
+  ]
+}

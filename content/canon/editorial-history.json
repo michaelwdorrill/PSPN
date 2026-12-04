@@ -2284,6 +2284,143 @@
           "team": "fuchsia"
         }
       ]
+    },
+    {
+      "key": "s2-w0",
+      "season": 2,
+      "week": 0,
+      "focus": "draft-grades",
+      "powerTheme": "Third and seven",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "saffron"
+        },
+        {
+          "rank": 2,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 3,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 4,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 5,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 6,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 7,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 8,
+          "team": "dewford"
+        },
+        {
+          "rank": 9,
+          "team": "petalburg"
+        },
+        {
+          "rank": 10,
+          "team": "rustboro"
+        },
+        {
+          "rank": 11,
+          "team": "eterna"
+        },
+        {
+          "rank": 12,
+          "team": "mahogany"
+        },
+        {
+          "rank": 13,
+          "team": "hearthome"
+        },
+        {
+          "rank": 14,
+          "team": "mauville"
+        },
+        {
+          "rank": 15,
+          "team": "cianwood"
+        },
+        {
+          "rank": 16,
+          "team": "olivine"
+        },
+        {
+          "rank": 17,
+          "team": "vermilion"
+        },
+        {
+          "rank": 18,
+          "team": "celadon"
+        },
+        {
+          "rank": 19,
+          "team": "violet"
+        },
+        {
+          "rank": 20,
+          "team": "pewter"
+        },
+        {
+          "rank": 21,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 22,
+          "team": "canalave"
+        },
+        {
+          "rank": 23,
+          "team": "cerulean"
+        },
+        {
+          "rank": 24,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 25,
+          "team": "veilstone"
+        },
+        {
+          "rank": 26,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 27,
+          "team": "viridian"
+        },
+        {
+          "rank": 28,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 29,
+          "team": "pastoria"
+        },
+        {
+          "rank": 30,
+          "team": "azalea"
+        },
+        {
+          "rank": 31,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 32,
+          "team": "fortree"
+        }
+      ]
     }
   ]
 }
