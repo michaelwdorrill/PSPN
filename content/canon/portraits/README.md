@@ -14,6 +14,10 @@ Preserve the close fade, neatly edged beard and black wraparound frames with ora
 
 Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
 
+### Trent Scarboro · Saffron Psirens
+
+Keep Trent’s tousled dark hair, light eyes, short beard and sidelong glance. His long black wool trench coat has a turned-up collar. Keep the shirt, trousers, buttons and belt black. The sole color on his outfit comes from the [Psirens’ pink-and-blue eye emblem](../../../web/assets/logos/saffron.svg) on the left breast. When a player comes off the field, turn Trent toward him and let the attention in his face carry the scene. [Trent’s portrait](trent-scarboro.webp)
+
 ### Tyler Scarboro · Rustboro Stone
 
 Keep Tyler’s swept brown hair, sandy mustache and clean-shaven chin. On the sideline he wears a black headset and an open blue denim jacket over a navy crewneck. Roll the sleeves to his elbows and place Rustboro’s silver stone crest above the left chest pocket. A tilted head and an uneven smile suit his dry curiosity. In a teaching scene, let his pencil pause halfway through a route as a receiver asks a question that genuinely interests him. [Tyler’s portrait](tyler-scarboro.webp)
