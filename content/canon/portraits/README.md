@@ -16,7 +16,7 @@ Keep the shaved head, close beard and glasses. The cream cable-knit sweater, bur
 
 ### Tyler Scarboro · Rustboro Stone
 
-Keep Tyler’s swept brown hair, sandy mustache and clean-shaven chin. On the sideline he wears a black headset and a navy shirt with Rustboro’s silver stone crest. A tilted head and an uneven smile suit his dry curiosity. In a teaching scene, let his pencil pause halfway through a route as a receiver asks a question that genuinely interests him. [Tyler’s portrait](tyler-scarboro.webp)
+Keep Tyler’s swept brown hair, sandy mustache and clean-shaven chin. On the sideline he wears a black headset and an open blue denim jacket over a navy crewneck. Roll the sleeves to his elbows and place Rustboro’s silver stone crest above the left chest pocket. A tilted head and an uneven smile suit his dry curiosity. In a teaching scene, let his pencil pause halfway through a route as a receiver asks a question that genuinely interests him. [Tyler’s portrait](tyler-scarboro.webp)
 
 ### Wilson Brantley · Jubilife Jaguars
 
