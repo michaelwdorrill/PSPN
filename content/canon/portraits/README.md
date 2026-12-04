@@ -1,0 +1,19 @@
+# PSPN coach portrait references
+
+Use the linked portrait as the likeness reference when drawing a coach for a cover or a sideline illustration. Carry the face and proportions into the new pose. Draw coaches as adult human trainers in the Pokémon world. Keep standalone references on a transparent background. The [world canon](../world.json) pairs each portrait with its franchise key and records the coaches’ editorial personas.
+
+### Connor McLarren · Mt. Silver Reds
+
+Keep Connor’s short, slightly tousled dark hair, rectangular glasses, light stubble and small, crooked smile. His crimson quarter-zip carries the Reds’ silver mountain crest. The folded call sheet rests low at his side. The Curt Cignetti influence comes through in how little Connor needs to do. At a press conference, a slight lift of the brow can carry his whole response to someone picking against the Reds. Mt. Silver’s franchise key is `goldenrod`. [Connor’s portrait](connor-mclarren.webp)
+
+### Karson Jones · Sunyshore Starseekers
+
+Preserve the close fade, neatly edged beard and black wraparound frames with orange mirrored lenses. His white quilted vest carries magenta trim and a four-point star. Keep his chin level and his shoulders loose. In a crowded sideline scene, let people turn toward him while he holds his ground. [Karson’s portrait](karson-jones.webp)
+
+### Michael Dorrill · Mossdeep
+
+Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
+
+### Wilson Brantley · Jubilife Jaguars
+
+Keep the close crop, clear frames, light facial hair and broad grin. His blue-and-gold patterned shirt, headset and open-handed gestures capture his ease around other people. Jubilife’s franchise key is `veilstone`. [Wilson’s portrait](wilson-brantley.webp)

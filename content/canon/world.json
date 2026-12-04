@@ -273,7 +273,7 @@
       900,
       1500
     ],
-    "canonApproval": "Michael explicitly approved the two favorites/two rivals and volume settings in the Week 5 chat. On November 11, 2026 he approved all six coaching inspirations saved in coachPersonas for future coverage. Other proposed biographical lore and venues remain unadopted."
+    "canonApproval": "Michael explicitly approved the two favorites/two rivals and volume settings in the Week 5 chat. On November 11, 2026 he approved the original six coaching inspirations. On December 4, 2026 he updated Connor McLarren’s coaching inspiration to Curt Cignetti. Other proposed biographical lore and venues remain unadopted."
   },
   "coachPersonas": {
     "mossdeep": {
@@ -292,9 +292,9 @@
     },
     "goldenrod": {
       "name": "Connor McLarren",
-      "inspiration": "Steve Spurrier",
-      "direction": "User-approved November 11, 2026: The smiling needler: clever, competitive and casually mischievous. Enjoys a well-placed jab at a rival and lets the room discover the insult.",
-      "voice": "Build barbs around verified results and established rivalries. Show respect for worthy opponents and take responsibility when his own team falls short.",
+      "inspiration": "Curt Cignetti",
+      "direction": "Connor expects Mt. Silver to win and finds it faintly amusing when someone asks his permission to believe it. Give him the same even manner after an upset as after an ordinary Saturday. When the Reds fall short, he owns the result and goes straight to the correction.",
+      "voice": "Give him short, matter-of-fact answers. Asked whether the Reds belong, he can name the down his players converted and let the room draw its conclusion. A follow-up about how they did it earns a fuller answer. Leave room for dry humor and give the player who made the play his due.",
       "evidence": "Use verified game events and the existing authorized fictional interview convention. Borrow temperament; develop an original league character without importing real quotations, biography, catchphrases or unsupported events."
     },
     "sunyshore": {
@@ -329,6 +329,8 @@
   },
   "coachPortraits": {
     "mossdeep": "portraits/michael-dorrill.webp",
+    "goldenrod": "portraits/connor-mclarren.webp",
+    "sunyshore": "portraits/karson-jones.webp",
     "veilstone": "portraits/wilson-brantley.webp"
   }
 }
