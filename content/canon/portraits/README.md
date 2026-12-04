@@ -14,6 +14,10 @@ Preserve the close fade, neatly edged beard and black wraparound frames with ora
 
 Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
 
+### Tyler Scarboro · Rustboro Stone
+
+Keep Tyler’s swept brown hair, sandy mustache and clean-shaven chin. On the sideline he wears a black headset and a navy shirt with Rustboro’s silver stone crest. A tilted head and an uneven smile suit his dry curiosity. In a teaching scene, let his pencil pause halfway through a route as a receiver asks a question that genuinely interests him. [Tyler’s portrait](tyler-scarboro.webp)
+
 ### Wilson Brantley · Jubilife Jaguars
 
 Keep the close crop, clear frames, light facial hair and broad grin. His blue-and-gold patterned shirt, headset and open-handed gestures capture his ease around other people. Jubilife’s franchise key is `veilstone`. [Wilson’s portrait](wilson-brantley.webp)
