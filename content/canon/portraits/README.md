@@ -14,6 +14,10 @@ Preserve the close fade, neatly edged beard and black wraparound frames with ora
 
 Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
 
+### Travis Scarboro · Lavender Wails
+
+Keep Travis’s long, narrow face and swept brown hair that kicks out at the nape. For his signature grin, lift his chin and open his eyes wide. The long black Matrix-style trench coat hangs open over a black crewneck, with the Wails’ [white ghost on a lavender shield](../../../web/assets/logos/ecruteak.svg) at his left chest. In a posed portrait, he cradles an ivory stage skull in one palm and slips his other hand into his coat pocket. [Travis’s portrait](travis-scarboro.webp)
+
 ### Trent Scarboro · Saffron Psirens
 
 Keep Trent’s tousled dark hair, light eyes, short beard and sidelong glance. His long black wool trench coat has a turned-up collar. Keep the shirt, trousers, buttons and belt black. The sole color on his outfit comes from the [Psirens’ pink-and-blue eye emblem](../../../web/assets/logos/saffron.svg) on the left breast. When a player comes off the field, turn Trent toward him and let the attention in his face carry the scene. [Trent’s portrait](trent-scarboro.webp)
