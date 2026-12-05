@@ -8,7 +8,7 @@ Keep Connor’s short, slightly tousled dark hair, rectangular glasses, light st
 
 ### Kameron Doughty · Fortree Skyhawks
 
-Keep Kameron’s closely shaved head, short beard and slim wire-frame glasses. His cheeks lift with his broad grin. In the reference he has one hand in his pocket and is looking toward someone just outside the frame. He wears an untucked pale yellow polo over khakis, with the [Skyhawks’ blue shield and white wings](../../../web/assets/logos/fortree.svg) on his left chest. [Kameron’s portrait](kameron-doughty.webp)
+Keep Kameron’s closely shaved head, short beard and slim wire-frame glasses. His cheeks lift with his broad grin. In the reference he has one hand in his pocket and is looking toward someone just outside the frame. He wears a plain sky-blue polo with a navy collar over khakis. The [Skyhawks’ blue shield and white wings](../../../web/assets/logos/fortree.svg) sit on his left chest. [Kameron’s portrait](kameron-doughty.webp)
 
 ### Karson Jones · Sunyshore Starseekers
 
