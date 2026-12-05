@@ -6,6 +6,10 @@ Use the linked portrait as the likeness reference when drawing a coach for a cov
 
 Keep Connor’s short, slightly tousled dark hair, rectangular glasses, light stubble and small, crooked smile. His crimson quarter-zip carries the Reds’ silver mountain crest. The folded call sheet rests low at his side. The Curt Cignetti influence comes through in how little Connor needs to do. At a press conference, a slight lift of the brow can carry his whole response to someone picking against the Reds. Mt. Silver’s franchise key is `goldenrod`. [Connor’s portrait](connor-mclarren.webp)
 
+### Kameron Doughty · Fortree Skyhawks
+
+Keep Kameron’s closely shaved head, short beard and slim wire-frame glasses. His cheeks lift with his broad grin. In the reference he has one hand in his pocket and is looking toward someone just outside the frame. He wears an untucked pale yellow polo over khakis, with the [Skyhawks’ blue shield and white wings](../../../web/assets/logos/fortree.svg) on his left chest. [Kameron’s portrait](kameron-doughty.webp)
+
 ### Karson Jones · Sunyshore Starseekers
 
 Preserve the close fade, neatly edged beard and black wraparound frames with orange mirrored lenses. His white quilted vest carries magenta trim and a four-point star. Keep his chin level and his shoulders loose. In a crowded sideline scene, let people turn toward him while he holds his ground. [Karson’s portrait](karson-jones.webp)
