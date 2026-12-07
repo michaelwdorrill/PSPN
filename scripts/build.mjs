@@ -18,7 +18,19 @@ for(const {data}of editions){audit(data);assert.equal(data.editions.length,1);co
  for(const a of e.articles){assert(/^[a-z0-9-]+$/.test(a.id));const target=path.join(out,`articles/s${e.season}/w${e.week}/${a.id}.html`);let html=shell.replace('<head>','<head><base href="../../../">').replace('<body>',`<body data-page="article" data-article="${escape(a.id)}" data-season="${e.season}" data-week="${e.week}">`).replace(/<title>.*?<\/title>/,`<title>${escape(a.title)} | PSPN</title>`).replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${escape(a.dek)}"><meta property="og:title" content="${escape(a.title)}"><meta property="og:description" content="${escape(a.dek)}"><meta property="og:type" content="article">`);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);articles++;}
 }
 assert(fs.existsSync(path.join(out,'edition.json')),'Latest edition is missing');archive.editions.sort((a,b)=>b.season-a.season||b.week-a.week);fs.writeFileSync(path.join(out,'archive.json'),JSON.stringify(archive,null,2)+'\n');fs.writeFileSync(path.join(out,'.nojekyll'),'');
-const current=read(path.join(out,'edition.json')),e=current.editions[0];assert.equal(e.articles.filter(a=>a.type==='recap').length,e.stories.length);if(e.week>=5)assert(e.articles.every(a=>a.art?.src),'Every current article requires bound cover artwork');assert(e.articles.filter(a=>a.type==='recap').every(a=>a.wordCount>=(e.week>=5?800:1300)),'Featured recaps must be complete');
+const current=read(path.join(out,'edition.json')),e=current.editions[0];
+const recaps=e.articles.filter(a=>a.type==='recap');
+assert.equal(recaps.length,e.stories.length);
+if(e.week>=5)assert(e.articles.every(a=>a.art?.src),'Every current article requires bound cover artwork');
+if(e.season===2&&e.week===1){
+ const reviewed=read(path.join(root,'content/articles/articles-s2-w1.json'));
+ assert.deepEqual(e.articles,reviewed.articles,'Week 1 must match the reviewed article source');
+ assert.equal(e.articles.length,17);
+ assert.equal(recaps.length,8);
+ assert(e.articles.every(a=>a.art?.src&&a.art?.alt));
+}else{
+ assert(recaps.every(a=>a.wordCount>=(e.week>=5?800:1300)),'Featured recaps must be complete');
+}
 // Michael's S1 W21 commission replaces rankings, columns and the separate slate
 // article with five individual Bowl previews, led by Tessa's neutral analysis.
 if(e.season===2&&e.week===0){
