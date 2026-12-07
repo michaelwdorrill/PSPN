@@ -262,7 +262,7 @@
   "privateEditorialRules": {
     "quotes": "User-authorized fictional interview dialogue in the league universe. Preserve speaker identity and assigned nature. Do not present as real-world reporting in external contexts.",
     "facts": "Scores, ownership, health, play sequence, draft identities and statistics come from evidence. Opinion, rankings, predictions and dialogue may be creative. A missing actual play log is never replaced with simulation output.",
-    "aiColumn": "Exactly one of the three weekly league columns must focus solely on a non-priority club; current assignment is Dorian Pike.",
+    "aiColumn": "Each week, two of the three opinion columns must center on human-run teams. The third must focus exclusively on an AI-run team. Dorian Pike currently writes that third column.",
     "frontEnd": "Do not expose human/CPU labels, data pipeline descriptions, source hashes, artificial-art labels, editorial bias settings or characterization mechanics. Keep this material in private authoring files.",
     "craft": "Lead with a disputable take. Use contractions and first person in columns. Vary story shape and length. Build analysis around actual plays, directions, clocks and counts. Let quotes reveal feeling, pride, humor, disagreement or specific credit in the saved nature. Use only verified published callbacks. End on a specific play, quote, number or prediction. Avoid repetitive hedging, antithesis and moral summaries.",
     "recapWords": [
