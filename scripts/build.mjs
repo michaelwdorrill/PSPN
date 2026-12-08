@@ -22,11 +22,12 @@ const current=read(path.join(out,'edition.json')),e=current.editions[0];
 const recaps=e.articles.filter(a=>a.type==='recap');
 assert.equal(recaps.length,e.stories.length);
 if(e.week>=5)assert(e.articles.every(a=>a.art?.src),'Every current article requires bound cover artwork');
-if(e.season===2&&e.week===1){
- const reviewed=read(path.join(root,'content/articles/articles-s2-w1.json'));
- assert.deepEqual(e.articles,reviewed.articles,'Week 1 must match the reviewed article source');
- assert.equal(e.articles.length,17);
- assert.equal(recaps.length,8);
+if(e.season===2&&[1,2].includes(e.week)){
+ const reviewed=read(path.join(root,`content/articles/articles-s2-w${e.week}.json`));
+ assert.deepEqual(e.articles,reviewed.articles,'Edition must match the reviewed article source');
+ assert.equal(e.articles.length,e.week===1?17:14);
+ assert.equal(recaps.length,e.week===1?8:7);
+ assert(recaps.every(a=>e.games.some(g=>g.gid===a.game)&&e.stories.some(s=>s.id===a.id&&s.game===a.game)));
  assert(e.articles.every(a=>a.art?.src&&a.art?.alt));
 }else{
  assert(recaps.every(a=>a.wordCount>=(e.week>=5?800:1300)),'Featured recaps must be complete');

@@ -36,3 +36,6 @@ a.all-scores{display:flex;flex-direction:column;align-items:center;justify-conte
 
 /* Keep Manning's face and number visible in the W21 card crop. */
 img[src$="s1-w21-preview-rowan.webp"]{object-position:center 18%}
+
+.long-article .hero-caption{margin:.65rem auto 0;padding:0 1.2rem;max-width:80ch;font-size:.875rem;line-height:1.45;color:var(--muted)}
+.story .art-link img[src*="/s2w2-"]{aspect-ratio:auto;object-fit:contain}

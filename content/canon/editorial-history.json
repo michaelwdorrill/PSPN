@@ -2558,6 +2558,143 @@
           "team": "viridian"
         }
       ]
+    },
+    {
+      "key": "s2-w2",
+      "season": 2,
+      "week": 2,
+      "focus": "HB",
+      "powerTheme": "Who can win it a second way?",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "saffron"
+        },
+        {
+          "rank": 3,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 4,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 5,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 6,
+          "team": "hearthome"
+        },
+        {
+          "rank": 7,
+          "team": "cianwood"
+        },
+        {
+          "rank": 8,
+          "team": "rustboro"
+        },
+        {
+          "rank": 9,
+          "team": "veilstone"
+        },
+        {
+          "rank": 10,
+          "team": "eterna"
+        },
+        {
+          "rank": 11,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 12,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 13,
+          "team": "violet"
+        },
+        {
+          "rank": 14,
+          "team": "olivine"
+        },
+        {
+          "rank": 15,
+          "team": "mauville"
+        },
+        {
+          "rank": 16,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 17,
+          "team": "vermilion"
+        },
+        {
+          "rank": 18,
+          "team": "dewford"
+        },
+        {
+          "rank": 19,
+          "team": "canalave"
+        },
+        {
+          "rank": 20,
+          "team": "pewter"
+        },
+        {
+          "rank": 21,
+          "team": "fortree"
+        },
+        {
+          "rank": 22,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 23,
+          "team": "petalburg"
+        },
+        {
+          "rank": 24,
+          "team": "cerulean"
+        },
+        {
+          "rank": 25,
+          "team": "mahogany"
+        },
+        {
+          "rank": 26,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 27,
+          "team": "viridian"
+        },
+        {
+          "rank": 28,
+          "team": "celadon"
+        },
+        {
+          "rank": 29,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 30,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 31,
+          "team": "pastoria"
+        },
+        {
+          "rank": 32,
+          "team": "azalea"
+        }
+      ]
     }
   ]
 }
