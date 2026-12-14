@@ -1,0 +1,535 @@
+{
+  "season": 2,
+  "week": 3,
+  "nextWeek": 4,
+  "games": [
+    {
+      "gid": "2-04-cianwood",
+      "away": "viridian",
+      "home": "cianwood",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 23
+        },
+        {
+          "author": "mara-voss",
+          "away": 9,
+          "home": 20
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 17
+        },
+        {
+          "author": "dorian-pike",
+          "away": 6,
+          "home": 27
+        },
+        {
+          "author": "tessa-wren",
+          "away": 10,
+          "home": 24
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-azalea",
+      "away": "pewter",
+      "home": "azalea",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 20,
+          "home": 6
+        },
+        {
+          "author": "mara-voss",
+          "away": 16,
+          "home": 9
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 16
+        },
+        {
+          "author": "dorian-pike",
+          "away": 24,
+          "home": 7
+        },
+        {
+          "author": "tessa-wren",
+          "away": 17,
+          "home": 10
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-goldenrod",
+      "away": "celadon",
+      "home": "goldenrod",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 41
+        },
+        {
+          "author": "mara-voss",
+          "away": 7,
+          "home": 38
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 31
+        },
+        {
+          "author": "dorian-pike",
+          "away": 10,
+          "home": 48
+        },
+        {
+          "author": "tessa-wren",
+          "away": 10,
+          "home": 38
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-olivine",
+      "away": "cinnabar",
+      "home": "olivine",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 27,
+          "home": 17
+        },
+        {
+          "author": "mara-voss",
+          "away": 20,
+          "home": 23
+        },
+        {
+          "author": "ellis-quill",
+          "away": 23,
+          "home": 20
+        },
+        {
+          "author": "dorian-pike",
+          "away": 31,
+          "home": 13
+        },
+        {
+          "author": "tessa-wren",
+          "away": 24,
+          "home": 21
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-blackthorn",
+      "away": "cerulean",
+      "home": "blackthorn",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 6,
+          "home": 30
+        },
+        {
+          "author": "mara-voss",
+          "away": 3,
+          "home": 28
+        },
+        {
+          "author": "ellis-quill",
+          "away": 10,
+          "home": 24
+        },
+        {
+          "author": "dorian-pike",
+          "away": 7,
+          "home": 38
+        },
+        {
+          "author": "tessa-wren",
+          "away": 6,
+          "home": 27
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-violet",
+      "away": "saffron",
+      "home": "violet",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 42,
+          "home": 13
+        },
+        {
+          "author": "mara-voss",
+          "away": 34,
+          "home": 10
+        },
+        {
+          "author": "ellis-quill",
+          "away": 35,
+          "home": 20
+        },
+        {
+          "author": "dorian-pike",
+          "away": 45,
+          "home": 14
+        },
+        {
+          "author": "tessa-wren",
+          "away": 37,
+          "home": 13
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-ecruteak",
+      "away": "vermilion",
+      "home": "ecruteak",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 24,
+          "home": 35
+        },
+        {
+          "author": "mara-voss",
+          "away": 28,
+          "home": 31
+        },
+        {
+          "author": "ellis-quill",
+          "away": 27,
+          "home": 24
+        },
+        {
+          "author": "dorian-pike",
+          "away": 21,
+          "home": 38
+        },
+        {
+          "author": "tessa-wren",
+          "away": 27,
+          "home": 34
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-mahogany",
+      "away": "fuchsia",
+      "home": "mahogany",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 13,
+          "home": 16
+        },
+        {
+          "author": "mara-voss",
+          "away": 17,
+          "home": 13
+        },
+        {
+          "author": "ellis-quill",
+          "away": 16,
+          "home": 14
+        },
+        {
+          "author": "dorian-pike",
+          "away": 10,
+          "home": 23
+        },
+        {
+          "author": "tessa-wren",
+          "away": 14,
+          "home": 17
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-snowpoint",
+      "away": "rustboro",
+      "home": "snowpoint",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 30,
+          "home": 10
+        },
+        {
+          "author": "mara-voss",
+          "away": 23,
+          "home": 9
+        },
+        {
+          "author": "ellis-quill",
+          "away": 21,
+          "home": 17
+        },
+        {
+          "author": "dorian-pike",
+          "away": 34,
+          "home": 6
+        },
+        {
+          "author": "tessa-wren",
+          "away": 24,
+          "home": 13
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-oreburgh",
+      "away": "petalburg",
+      "home": "oreburgh",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 9,
+          "home": 16
+        },
+        {
+          "author": "mara-voss",
+          "away": 10,
+          "home": 17
+        },
+        {
+          "author": "ellis-quill",
+          "away": 20,
+          "home": 16
+        },
+        {
+          "author": "dorian-pike",
+          "away": 7,
+          "home": 20
+        },
+        {
+          "author": "tessa-wren",
+          "away": 13,
+          "home": 17
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-eterna",
+      "away": "dewford",
+      "home": "eterna",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 16
+        },
+        {
+          "author": "mara-voss",
+          "away": 9,
+          "home": 14
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 12
+        },
+        {
+          "author": "dorian-pike",
+          "away": 10,
+          "home": 23
+        },
+        {
+          "author": "tessa-wren",
+          "away": 10,
+          "home": 20
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-canalave",
+      "away": "mauville",
+      "home": "canalave",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 20,
+          "home": 17
+        },
+        {
+          "author": "mara-voss",
+          "away": 16,
+          "home": 20
+        },
+        {
+          "author": "ellis-quill",
+          "away": 20,
+          "home": 23
+        },
+        {
+          "author": "dorian-pike",
+          "away": 24,
+          "home": 20
+        },
+        {
+          "author": "tessa-wren",
+          "away": 21,
+          "home": 17
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-sunyshore",
+      "away": "lavaridge",
+      "home": "sunyshore",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 16,
+          "home": 27
+        },
+        {
+          "author": "mara-voss",
+          "away": 19,
+          "home": 23
+        },
+        {
+          "author": "ellis-quill",
+          "away": 24,
+          "home": 21
+        },
+        {
+          "author": "dorian-pike",
+          "away": 20,
+          "home": 28
+        },
+        {
+          "author": "tessa-wren",
+          "away": 17,
+          "home": 27
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-hearthome",
+      "away": "fortree",
+      "home": "hearthome",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 13,
+          "home": 31
+        },
+        {
+          "author": "mara-voss",
+          "away": 17,
+          "home": 27
+        },
+        {
+          "author": "ellis-quill",
+          "away": 21,
+          "home": 28
+        },
+        {
+          "author": "dorian-pike",
+          "away": 10,
+          "home": 35
+        },
+        {
+          "author": "tessa-wren",
+          "away": 17,
+          "home": 31
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-veilstone",
+      "away": "mossdeep",
+      "home": "veilstone",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 52,
+          "home": 17
+        },
+        {
+          "author": "mara-voss",
+          "away": 42,
+          "home": 17
+        },
+        {
+          "author": "ellis-quill",
+          "away": 38,
+          "home": 24
+        },
+        {
+          "author": "dorian-pike",
+          "away": 55,
+          "home": 14
+        },
+        {
+          "author": "tessa-wren",
+          "away": 45,
+          "home": 20
+        }
+      ],
+      "retrospective": true
+    },
+    {
+      "gid": "2-04-pastoria",
+      "away": "sootopolis",
+      "home": "pastoria",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 17,
+          "home": 13
+        },
+        {
+          "author": "mara-voss",
+          "away": 10,
+          "home": 16
+        },
+        {
+          "author": "ellis-quill",
+          "away": 14,
+          "home": 20
+        },
+        {
+          "author": "dorian-pike",
+          "away": 21,
+          "home": 10
+        },
+        {
+          "author": "tessa-wren",
+          "away": 16,
+          "home": 13
+        }
+      ],
+      "retrospective": true
+    }
+  ]
+}

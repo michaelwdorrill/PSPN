@@ -39,3 +39,24 @@ img[src$="s1-w21-preview-rowan.webp"]{object-position:center 18%}
 
 .long-article .hero-caption{margin:.65rem auto 0;padding:0 1.2rem;max-width:80ch;font-size:.875rem;line-height:1.45;color:var(--muted)}
 .story .art-link img[src*="/s2w2-"]{aspect-ratio:auto;object-fit:contain}
+/* A full issue download belongs with its edition title, including in the archive. */
+.edition-meta.has-download {max-width:none;flex:none}
+a.issue-download {
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:46px;padding:10px 16px;border-radius:6px;
+  background:#bf1635;color:white;font:700 0.94rem/1.2 Arial,Helvetica,sans-serif;
+  white-space:nowrap;box-shadow:0 2px 4px #0002
+}
+a.issue-download small {font-size:.75rem;line-height:1.2;border-left:1px solid #ffffff70;padding-left:10px}
+a.issue-download:hover {background:#96122c;color:white;text-decoration:none}
+.archive-edition-title {gap:12px;flex-wrap:wrap}
+.archive-edition-title h2 {margin-right:auto}
+.archive-edition-title a.issue-download {font-size:.875rem;min-height:44px}
+@media(max-width:620px){
+ .edition-banner:has(.has-download){flex-wrap:wrap;align-items:center;gap:14px}
+ .has-download a.issue-download,.archive-edition-title a.issue-download{padding:10px 13px}
+ .archive-edition-title a.issue-download{width:100%}
+}
+@media(max-width:480px){
+ .edition-meta.has-download,.has-download a.issue-download{width:100%}
+}

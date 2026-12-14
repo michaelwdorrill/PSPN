@@ -45,3 +45,6 @@ Current content originated in the owner’s league workspace with a documented e
 ## Asset provenance
 
 Team emblem geometry and pixel Pokémon icons use the league game’s public assets at all22pokemon.com. The five current feature images were created for this league. Historical images have content-based filenames and must not be replaced with a new week’s image. ESPN game-center layouts and user-supplied ranking examples informed the structure; their code, branding and article prose are not copied.
+## Issue PDFs
+
+Place the approved issue in `web/issues/PSPN-S{season}-W{week}.pdf`. The build discovers it and adds a same-origin download with its file size to the edition banner and archive. An edition without a PDF keeps its existing banner. Only the reader edition belongs here. Keep proof galleries and league exports outside the publication.

@@ -2695,6 +2695,280 @@
           "team": "azalea"
         }
       ]
+    },
+    {
+      "key": "s2-w3",
+      "season": 2,
+      "week": 3,
+      "focus": "WR",
+      "powerTheme": "The seven clubs still arguing about first place",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 3,
+          "team": "saffron"
+        },
+        {
+          "rank": 4,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 5,
+          "team": "rustboro"
+        },
+        {
+          "rank": 6,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 7,
+          "team": "hearthome"
+        },
+        {
+          "rank": 8,
+          "team": "cianwood"
+        },
+        {
+          "rank": 9,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 10,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 11,
+          "team": "veilstone"
+        },
+        {
+          "rank": 12,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 13,
+          "team": "eterna"
+        },
+        {
+          "rank": 14,
+          "team": "mauville"
+        },
+        {
+          "rank": 15,
+          "team": "vermilion"
+        },
+        {
+          "rank": 16,
+          "team": "olivine"
+        },
+        {
+          "rank": 17,
+          "team": "canalave"
+        },
+        {
+          "rank": 18,
+          "team": "pewter"
+        },
+        {
+          "rank": 19,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 20,
+          "team": "violet"
+        },
+        {
+          "rank": 21,
+          "team": "dewford"
+        },
+        {
+          "rank": 22,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 23,
+          "team": "petalburg"
+        },
+        {
+          "rank": 24,
+          "team": "cerulean"
+        },
+        {
+          "rank": 25,
+          "team": "celadon"
+        },
+        {
+          "rank": 26,
+          "team": "viridian"
+        },
+        {
+          "rank": 27,
+          "team": "fortree"
+        },
+        {
+          "rank": 28,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 29,
+          "team": "mahogany"
+        },
+        {
+          "rank": 30,
+          "team": "pastoria"
+        },
+        {
+          "rank": 31,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 32,
+          "team": "azalea"
+        }
+      ]
+    },
+    {
+      "key": "s2-w4",
+      "season": 2,
+      "week": 4,
+      "focus": "TE",
+      "powerTheme": "One first win upends the whole top ten",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 3,
+          "team": "saffron"
+        },
+        {
+          "rank": 4,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 5,
+          "team": "rustboro"
+        },
+        {
+          "rank": 6,
+          "team": "cianwood"
+        },
+        {
+          "rank": 7,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 8,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 9,
+          "team": "canalave"
+        },
+        {
+          "rank": 10,
+          "team": "eterna"
+        },
+        {
+          "rank": 11,
+          "team": "hearthome"
+        },
+        {
+          "rank": 12,
+          "team": "olivine"
+        },
+        {
+          "rank": 13,
+          "team": "pewter"
+        },
+        {
+          "rank": 14,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 15,
+          "team": "vermilion"
+        },
+        {
+          "rank": 16,
+          "team": "mauville"
+        },
+        {
+          "rank": 17,
+          "team": "fortree"
+        },
+        {
+          "rank": 18,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 19,
+          "team": "veilstone"
+        },
+        {
+          "rank": 20,
+          "team": "petalburg"
+        },
+        {
+          "rank": 21,
+          "team": "pastoria"
+        },
+        {
+          "rank": 22,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 23,
+          "team": "violet"
+        },
+        {
+          "rank": 24,
+          "team": "dewford"
+        },
+        {
+          "rank": 25,
+          "team": "cerulean"
+        },
+        {
+          "rank": 26,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 27,
+          "team": "celadon"
+        },
+        {
+          "rank": 28,
+          "team": "viridian"
+        },
+        {
+          "rank": 29,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 30,
+          "team": "mahogany"
+        },
+        {
+          "rank": 31,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 32,
+          "team": "azalea"
+        }
+      ]
     }
   ]
 }

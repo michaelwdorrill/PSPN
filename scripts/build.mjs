@@ -14,7 +14,25 @@ assert(editions.length,'No editions');fs.mkdirSync(out,{recursive:true});fs.cpSy
 const shell=fs.readFileSync(path.join(root,'web/index.html'),'utf8'),archive={schema:1,editions:[]};let articles=0;
 for(const {data}of editions){audit(data);assert.equal(data.editions.length,1);const e=data.editions[0],rel=`editions/season-${e.season}/week-${e.week}.json`,dest=path.join(out,rel);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,JSON.stringify(data)+'\n');
  if(e.season===latest.season&&e.week===latest.week)fs.writeFileSync(path.join(out,'edition.json'),JSON.stringify(data)+'\n');
- archive.editions.push({season:e.season,week:e.week,title:`Season ${e.season} · ${e.week===0?'Preseason':'Week '+e.week}`,file:rel,articles:e.articles.map(({id,title,type,author,teams,wordCount})=>({id,title,type,author,teams,wordCount}))});
+ const pdfPath=`issues/PSPN-S${e.season}-W${e.week}.pdf`;
+ const pdfFile=path.join(root,'web',pdfPath);
+ const pdf=fs.existsSync(pdfFile)?{src:pdfPath,bytes:fs.statSync(pdfFile).size}:null;
+ if(pdf)assert.equal(fs.readFileSync(pdfFile).toString('ascii',0,5),'%PDF-',pdfPath);
+ if(e.season===2&&[3,4].includes(e.week)){
+  const reviewed=read(path.join(root,`content/articles/articles-s2-w${e.week}.json`));
+  assert.deepEqual(e.articles,reviewed.articles);
+  assert(pdf,'Approved issue PDF is missing');
+  const reports=e.articles.filter(a=>a.type==='recap');
+  assert.equal(reports.length,e.week===3?9:8);
+  assert(reports.every(a=>a.wordCount>=1250&&e.games.some(g=>g.gid===a.game)&&e.stories.some(s=>s.id===a.id&&s.game===a.game)));
+  assert(e.articles.every(a=>a.art?.src&&a.art.alt));
+  const art=e.articles.flatMap(a=>[a.art,...a.body.filter(b=>b.type==='figure')]);
+  assert.equal(new Set(art.map(p=>p.src)).size,e.week===3?34:30);
+  assert.equal(e.predictions.length,e.nextGames.length);
+  assert(e.predictions.every(g=>Boolean(g.retrospective)===(e.week===3)));
+  if(e.week===4)assert(!e.pickRecords,'Reconstructed picks are ungraded');
+ }
+ archive.editions.push({season:e.season,week:e.week,...(pdf?{pdf}:{}),title:`Season ${e.season} · ${e.week===0?'Preseason':'Week '+e.week}`,file:rel,articles:e.articles.map(({id,title,type,author,teams,wordCount})=>({id,title,type,author,teams,wordCount}))});
  for(const a of e.articles){assert(/^[a-z0-9-]+$/.test(a.id));const target=path.join(out,`articles/s${e.season}/w${e.week}/${a.id}.html`);let html=shell.replace('<head>','<head><base href="../../../">').replace('<body>',`<body data-page="article" data-article="${escape(a.id)}" data-season="${e.season}" data-week="${e.week}">`).replace(/<title>.*?<\/title>/,`<title>${escape(a.title)} | PSPN</title>`).replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${escape(a.dek)}"><meta property="og:title" content="${escape(a.title)}"><meta property="og:description" content="${escape(a.dek)}"><meta property="og:type" content="article">`);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);articles++;}
 }
 assert(fs.existsSync(path.join(out,'edition.json')),'Latest edition is missing');archive.editions.sort((a,b)=>b.season-a.season||b.week-a.week);fs.writeFileSync(path.join(out,'archive.json'),JSON.stringify(archive,null,2)+'\n');fs.writeFileSync(path.join(out,'.nojekyll'),'');
