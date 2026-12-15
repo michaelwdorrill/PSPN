@@ -3106,6 +3106,143 @@
           "team": "snowpoint"
         }
       ]
+    },
+    {
+      "key": "s2-w6",
+      "season": 2,
+      "week": 6,
+      "focus": "DL",
+      "powerTheme": "Who gets to keep the ball?",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 2,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 3,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 4,
+          "team": "cianwood"
+        },
+        {
+          "rank": 5,
+          "team": "rustboro"
+        },
+        {
+          "rank": 6,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 7,
+          "team": "saffron"
+        },
+        {
+          "rank": 8,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 9,
+          "team": "vermilion"
+        },
+        {
+          "rank": 10,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 11,
+          "team": "fortree"
+        },
+        {
+          "rank": 12,
+          "team": "canalave"
+        },
+        {
+          "rank": 13,
+          "team": "dewford"
+        },
+        {
+          "rank": 14,
+          "team": "hearthome"
+        },
+        {
+          "rank": 15,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 16,
+          "team": "olivine"
+        },
+        {
+          "rank": 17,
+          "team": "eterna"
+        },
+        {
+          "rank": 18,
+          "team": "veilstone"
+        },
+        {
+          "rank": 19,
+          "team": "pewter"
+        },
+        {
+          "rank": 20,
+          "team": "pastoria"
+        },
+        {
+          "rank": 21,
+          "team": "azalea"
+        },
+        {
+          "rank": 22,
+          "team": "mauville"
+        },
+        {
+          "rank": 23,
+          "team": "celadon"
+        },
+        {
+          "rank": 24,
+          "team": "petalburg"
+        },
+        {
+          "rank": 25,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 26,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 27,
+          "team": "mahogany"
+        },
+        {
+          "rank": 28,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 29,
+          "team": "cerulean"
+        },
+        {
+          "rank": 30,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 31,
+          "team": "viridian"
+        },
+        {
+          "rank": 32,
+          "team": "violet"
+        }
+      ]
     }
   ]
 }
