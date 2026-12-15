@@ -60,3 +60,39 @@ a.issue-download:hover {background:#96122c;color:white;text-decoration:none}
 @media(max-width:480px){
  .edition-meta.has-download,.has-download a.issue-download{width:100%}
 }
+
+/* Full-length previews alongside the weekly slate. */
+.marquee-previews {margin:0 0 26px; padding-top:15px; border-top:4px solid var(--red)}
+.marquee-previews h2 {display:flex; align-items:center; gap:12px; margin:0 0 15px; font-size:23px; line-height:1.15; letter-spacing:-.6px}
+.marquee-previews h2 span {font-size:11px; font-weight:800; color:var(--red); letter-spacing:1px; text-transform:uppercase}
+.marquee-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr)); gap:16px}
+.marquee-card {display:flex; flex-direction:column; background:var(--surface,#fff); border:1px solid var(--line); border-radius:7px; overflow:hidden}
+.marquee-card img {display:block; width:100%; height:auto}
+.marquee-copy {display:flex; flex-direction:column; flex:1; padding:15px 17px 17px}
+.marquee-fixture {font-size:12px; font-weight:700; color:var(--secondary,#555c65)}
+.marquee-card h3 {flex:1; font-size:clamp(20px,2vw,25px); font-weight:800; letter-spacing:-.6px; line-height:1.1; margin:7px 0 14px}
+.marquee-read,.full-preview-link {color:var(--red); font-size:13px; line-height:1.4; font-weight:800}
+.marquee-card small {white-space:nowrap; font-size:11px; margin-left:8px; color:var(--muted)}
+.marquee-card:hover h3,.full-preview-link:hover {text-decoration:underline; text-underline-offset:3px}
+.full-preview-link {display:inline-block; margin:0 0 18px}
+.preview-matchup .keys-grid p {font-size:14px; line-height:1.55}
+.picks-board:has(.pick-reason) {container-type:inline-size; container-name:panel-picks}
+.pick-card {background:var(--surface,#fff)}
+.pick-card .pick-reason {margin:0; padding:12px; color:var(--ink,#303744); font:14px/1.5 Georgia,serif; text-align:left}
+@container panel-picks (max-width:730px) {
+ .pick-cards {grid-template-columns:1fr; padding:12px}
+ .pick-card,.pick-card:last-child:nth-child(odd) {display:grid; grid-template-columns:min(24%,92px) 1fr; grid-template-rows:auto 1fr; width:100%}
+ .pick-choice {grid-row:1/3; justify-content:center}
+ .pick-choice img {width:38px; height:38px}
+ .pick-score {font-size:21px}
+ .pick-author {justify-content:start; min-height:0; padding:9px 12px}
+ .pick-card .pick-reason {padding:10px 12px}
+}
+@container panel-picks (max-width:300px) {
+ .pick-cards {padding:8px}
+ .pick-score {font-size:18px}
+ .pick-winner {font-size:8px}
+}
+@media (max-width:380px) {
+ .marquee-previews h2 {font-size:20px}
+}

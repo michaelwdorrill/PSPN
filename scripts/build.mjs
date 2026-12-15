@@ -32,6 +32,29 @@ for(const {data}of editions){audit(data);assert.equal(data.editions.length,1);co
   assert(e.predictions.every(g=>Boolean(g.retrospective)===(e.week===3)));
   if(e.week===4)assert(!e.pickRecords,'Reconstructed picks are ungraded');
  }
+ // Full panel copy and linked marquee previews began in Season 2, Week 6.
+ const fullPanel=e.season>2 || (e.season===2 && e.week>=6);
+ if(fullPanel && e.week>0 && e.week<18){
+  const slate=e.articles.find(a=>a.type==='preview');
+  const features=e.articles.filter(a=>a.previewFor);
+  const weekId=`s${e.season}-w${e.week}`;
+  assert.deepEqual(e.predictions,read(path.join(root,`content/predictions/predictions-${weekId}.json`)).games);
+  assert.deepEqual(e.articles,read(path.join(root,`content/articles/articles-${weekId}.json`)).articles);
+  for(const game of e.nextGames){
+   const matchup=slate?.matchups.find(m=>m.gid===game.gid);
+   const panel=e.predictions.find(p=>p.gid===game.gid)?.picks;
+   assert(matchup?.awayKey?.trim()&&matchup.homeKey?.trim(),`Missing team keys for ${game.gid}`);
+   assert(panel?.length===5&&new Set(panel.map(p=>p.author)).size===5&&panel.every(p=>p.reason?.trim()),`Missing panel blurbs for ${game.gid}`);
+   if(e.clubhouse.includes(game.away)&&e.clubhouse.includes(game.home)){
+    assert.equal(features.filter(a=>a.previewFor===game.gid).length,1,`Expected one full preview for ${game.gid}`);
+   }
+  }
+  for(const a of features){
+   const game=e.nextGames.find(g=>g.gid===a.previewFor);
+   assert(game&&a.type==='feature'&&a.art?.src&&a.art.alt,`Invalid full preview ${a.id}`);
+   assert.deepEqual(a.teams,[game.away,game.home],`Preview teams out of order for ${a.id}`);
+  }
+ }
  archive.editions.push({season:e.season,week:e.week,...(pdf?{pdf}:{}),title:`Season ${e.season} · ${e.week===0?'Preseason':'Week '+e.week}`,file:rel,articles:e.articles.map(({id,title,type,author,teams,wordCount})=>({id,title,type,author,teams,wordCount}))});
  for(const a of e.articles){assert(/^[a-z0-9-]+$/.test(a.id));const target=path.join(out,`articles/s${e.season}/w${e.week}/${a.id}.html`);let html=shell.replace('<head>','<head><base href="../../../">').replace('<body>',`<body data-page="article" data-article="${escape(a.id)}" data-season="${e.season}" data-week="${e.week}">`).replace(/<title>.*?<\/title>/,`<title>${escape(a.title)} | PSPN</title>`).replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${escape(a.dek)}"><meta property="og:title" content="${escape(a.title)}"><meta property="og:description" content="${escape(a.dek)}"><meta property="og:type" content="article">`);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);articles++;}
 }

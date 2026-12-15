@@ -1074,7 +1074,8 @@
           "type": "p",
           "text": "My pick is Blackthorn 30, Lavender 24."
         }
-      ]
+      ],
+      "previewFor": "2-07-ecruteak"
     },
     {
       "id": "sunyshore-at-jubilife-preview-s2-w6",
@@ -1182,7 +1183,8 @@
           "type": "p",
           "text": "My pick is Sunyshore 23, Jubilife 16."
         }
-      ]
+      ],
+      "previewFor": "2-07-veilstone"
     },
     {
       "id": "power-rankings-s2-w6",
@@ -1648,7 +1650,7 @@
         "caption": "All aboard for Mt. Silver. The Reds and the visiting Crushers have won all eleven games between them.",
         "alt": "All aboard for Mt. Silver. The Reds and the visiting Crushers have won all eleven games between them."
       },
-      "wordCount": 1290,
+      "wordCount": 3500,
       "matchups": [
         {
           "gid": "2-07-viridian",
@@ -1662,7 +1664,10 @@
           "prediction": {
             "away": 17,
             "home": 13
-          }
+          },
+          "matchup": "How far can a short throw take the Bloom?",
+          "awayKey": "Let Heatmor draw a linebacker out of the middle before sending Slowking into the vacancy.",
+          "homeKey": "Give Seaking a second carry on a good series. Make the Bloom bring help down before looking for Electivire."
         },
         {
           "gid": "2-07-pewter",
@@ -1676,7 +1681,10 @@
           "prediction": {
             "away": 34,
             "home": 9
-          }
+          },
+          "matchup": "Where can Wyrdeer go with the first throw?",
+          "awayKey": "Get Heliolisk moving across the formation to find out who’s following and who’s helping.",
+          "homeKey": "Look for Cloyster early. A completion on first down gives Seismitoad two chances to finish the job."
         },
         {
           "gid": "2-07-cerulean",
@@ -1690,7 +1698,10 @@
           "prediction": {
             "away": 20,
             "home": 10
-          }
+          },
+          "matchup": "A new outlet against a familiar rush",
+          "awayKey": "Make Farigiraf hold the ball. Take away the quick inside pass and give Bruxish room to turn the corner.",
+          "homeKey": "Get Zebstrika into space on first down. Leave the new slot receiver a short distance to convert."
         },
         {
           "gid": "2-07-saffron",
@@ -1704,7 +1715,10 @@
           "prediction": {
             "away": 10,
             "home": 34
-          }
+          },
+          "matchup": "Witten gives the champions another way inside",
+          "awayKey": "Keep Vivillon clear of the traffic by releasing from a stack. Give Archaludon a quick throw before the rush gets there.",
+          "homeKey": "Show the same look for a Witten release and a Skattebo run. Watch which defender takes the first step."
         },
         {
           "gid": "2-07-azalea",
@@ -1718,7 +1732,10 @@
           "prediction": {
             "away": 19,
             "home": 16
-          }
+          },
+          "matchup": "Can Azalea buy time for Vivillon?",
+          "awayKey": "Run Unfezant at the outside shoulder of the tackle. Keep Gliscor from sitting on Drampa’s next pass.",
+          "homeKey": "Make Infernape defend the handoff before he gets a chance to turn upfield."
         },
         {
           "gid": "2-07-goldenrod",
@@ -1732,7 +1749,10 @@
           "prediction": {
             "away": 17,
             "home": 28
-          }
+          },
+          "matchup": "How much help does the first tackler need?",
+          "awayKey": "Get Dodrio through the first wave often enough to keep Josh Alakazam on the bench.",
+          "homeKey": "Throw behind the first safety who comes down to help with Lynch. Let Tony Gyarzalez make the introduction."
         },
         {
           "gid": "2-07-violet",
@@ -1746,7 +1766,10 @@
           "prediction": {
             "away": 21,
             "home": 16
-          }
+          },
+          "matchup": "A chance for the Frost to make it two",
+          "awayKey": "Use Palafin to bring the safeties up and send Jolt Vick behind them on play action.",
+          "homeKey": "Run Furret toward the replacement for Dugtrio before giving Iron Jugulis another afternoon of long throws."
         },
         {
           "gid": "2-07-ecruteak",
@@ -1760,7 +1783,10 @@
           "prediction": {
             "away": 30,
             "home": 24
-          }
+          },
+          "matchup": "The price of a corner blitz",
+          "awayKey": "Have Meganium replace the blitzing corner in Hatterene’s first look. Take the six yards if they’re there.",
+          "homeKey": "Force a second read without abandoning Ninjask. Leave Hobbes available underneath for The Lavendirge."
         },
         {
           "gid": "2-07-rustboro",
@@ -1774,7 +1800,10 @@
           "prediction": {
             "away": 13,
             "home": 27
-          }
+          },
+          "matchup": "How many times will Dewford get the ball?",
+          "awayKey": "Get Swellow a touch on the opening series. A lead might buy the defense a throw on second down.",
+          "homeKey": "Run behind Bastiodon until the Breakers commit a safety. Give Quetzalcoatl the first look when they do."
         },
         {
           "gid": "2-07-lavaridge",
@@ -1788,7 +1817,10 @@
           "prediction": {
             "away": 34,
             "home": 10
-          }
+          },
+          "matchup": "Dan Voults gets the keys",
+          "awayKey": "Let Dan Voults find Gronkaludon underneath early. Keep a second blocker available on Delcatty’s side.",
+          "homeKey": "Give Musharna an easy completion on first down. Save the deep shot for a series that’s already moving."
         },
         {
           "gid": "2-07-fortree",
@@ -1802,7 +1834,10 @@
           "prediction": {
             "away": 17,
             "home": 23
-          }
+          },
+          "matchup": "Can the Surge get to Rabsca in time?",
+          "awayKey": "Line Sandslash up over Marowak. Leave a defender underneath to take away the quick answer to Basculegion.",
+          "homeKey": "Make Kingdra follow Arbok and give Marowak help on the first long passing down."
         },
         {
           "gid": "2-07-oreburgh",
@@ -1816,7 +1851,10 @@
           "prediction": {
             "away": 16,
             "home": 13
-          }
+          },
+          "matchup": "One possession ought to do it",
+          "awayKey": "Use Grafaiai to spell Seismitoad before fatigue gives the Miners another shot at the ball.",
+          "homeKey": "Give Nidoking the ball twice on a fresh set of downs. Make Delcatty wait for a chance to rush."
         },
         {
           "gid": "2-07-eterna",
@@ -1830,7 +1868,10 @@
           "prediction": {
             "away": 13,
             "home": 16
-          }
+          },
+          "matchup": "Was one good Sunday enough for the Blizzard?",
+          "awayKey": "Give Xatu a chance downfield before the Thorns can bring help across. Keep Ambipom inside on the other side.",
+          "homeKey": "Give Ambipom a second carry after a good first one. Keep Tatsugiri away from Hawlucha when the sticks are a long way off."
         },
         {
           "gid": "2-07-hearthome",
@@ -1844,7 +1885,10 @@
           "prediction": {
             "away": 19,
             "home": 13
-          }
+          },
+          "matchup": "Who gets the first clean look at Persian?",
+          "awayKey": "Give Jumpluff help over the top and let him jump the short pass. Look for Floatzel to protect a second-half lead.",
+          "homeKey": "Move Persian around before the snap. Give Aromatisse one clear read and get the ball out before the rush arrives."
         },
         {
           "gid": "2-07-veilstone",
@@ -1858,13 +1902,16 @@
           "prediction": {
             "away": 23,
             "home": 16
-          }
+          },
+          "matchup": "How long can Jubilife make Scar Abadie wait?",
+          "awayKey": "Test the edges with Thin Lizzy on the first series. Call the first throw for Abadie off the same backfield action.",
+          "homeKey": "Set the edge before chasing the quarterback. Let Kricketune and Pangoro go to work once the Starseekers have to throw."
         }
       ],
       "body": [
         {
           "type": "p",
-          "text": "Mara got ten winners out of fourteen last week. Ellis had nine, Rowan and I had eight and Dorian got seven with five closest calls. All five of us would like to congratulate Snowpoint on the win at Lavaridge and ask that nobody show the Blizzard last week’s issue. Mauville and Petalburg have the week off. All scores are visitors first."
+          "text": "Mara got ten winners out of fourteen last week. Ellis had nine, Rowan and I had eight and Dorian got seven with five closest calls. All five of us would like to congratulate Snowpoint on the win at Lavaridge and ask that nobody show the Blizzard last week’s issue. Mauville and Petalburg have the week off. Each card shows the winner first. The score table at the end lists the visitors first."
         }
       ]
     }
