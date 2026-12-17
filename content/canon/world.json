@@ -53,10 +53,12 @@
       ],
       "rivals": [
         "sunyshore",
-        "vermilion"
+        "vermilion",
+        "goldenrod"
       ],
       "volume": 4,
-      "canonEffective": "s1-w5"
+      "canonEffective": "s1-w5",
+      "magnetTrainMaul": "Saffron partisan. Hates Mt. Silver. Delivers a precise, smiling insult and remembers the yard Ariados saved. Effective Season 2, Week 7. Keep the other established allegiances and let the facts constrain the argument."
     },
     {
       "id": "mara-voss",
@@ -144,10 +146,12 @@
       ],
       "rivals": [
         "mossdeep",
-        "pewter"
+        "pewter",
+        "saffron"
       ],
       "volume": 10,
-      "canonEffective": "s1-w5"
+      "canonEffective": "s1-w5",
+      "magnetTrainMaul": "Mt. Silver partisan. Hates Saffron. Defends the western traveling support and brings up the fifteen sacks, the quarterback injuries and the price of a seat in the east. Effective Season 2, Week 7. Keep the other established allegiances and let the facts constrain the argument."
     },
     {
       "id": "tessa-wren",
@@ -277,7 +281,9 @@
       900,
       1500
     ],
-    "canonApproval": "Michael explicitly approved the two favorites/two rivals and volume settings in the Week 5 chat. On November 11, 2026 he approved the original six coaching inspirations. On December 4, 2026 he updated Connor McLarren’s coaching inspiration to Curt Cignetti. Other proposed biographical lore and venues remain unadopted."
+    "canonApproval": "Michael explicitly approved the two favorites/two rivals and volume settings in the Week 5 chat. On November 11, 2026 he approved the original six coaching inspirations. On December 4, 2026 he updated Connor McLarren’s coaching inspiration to Curt Cignetti. Other proposed biographical lore and venues remain unadopted.",
+    "sunyshoreSeason2": "Follow the Watzon story through the rest of Season 2 in Sunyshore game coverage. Track what Jones and the clubs knew, independent review, fan trust and access to confidential reporting. The allegations are serious, unspecified and unproven. Attribute opinions explicitly. Do not invent evidence, criminal findings, responses or silence. When there is no development use a short contextual reference. Read Ellis Quill’s Week 6 question, Jones’s reply and the Week 7 follow-up before updating. The trade to Cerulean changed the player’s club and left the accountability questions open. Treat any crowd artwork as illustrative. Portray angry, rumpled supporters without turning them into a punchline.",
+    "playerArtWorkflow": "Use content/canon/player-art.md for roster references, scene prompts, retries and the final artwork check. Commission fresh artwork for each story and issue. The Poke’s Tribune opens with a monochrome portrait of its featured Pokémon."
   },
   "coachPersonas": {
     "mossdeep": {
@@ -340,5 +346,46 @@
     "saffron": "portraits/trent-scarboro.webp",
     "veilstone": "portraits/wilson-brantley.webp",
     "fortree": "portraits/kameron-doughty.webp"
+  },
+  "rivalries": {
+    "magnetTrainMaul": {
+      "name": "Magnet Train Maul",
+      "teams": [
+        "goldenrod",
+        "saffron"
+      ],
+      "history": "The first great IFL rivalry. Both first-season games took place at Mt. Silver. In Week 15 the Reds won 36–33 on Adam Venutieri’s fifth field goal with five seconds left. In the Kanto–Johto final Saffron won 38–27 after converting fourth and seven and stopping fourth and two. The Reds took fifteen sacks across the two games. Season 2 Week 8 is their first meeting in Saffron.",
+      "identity": "Cold western mountain town with a regional working community and game crowds larger than the town itself. Warm eastern city with old and new money. Play with the western good guys and the black-coated eastern villains as fan banter. Keep private exchanges off the record. No evidence of bounties or deliberate injuries.",
+      "season1GameIds": [
+        "1-15-goldenrod",
+        "1-conference-kj-goldenrod"
+      ],
+      "season2Week8GameId": "2-08-saffron",
+      "week7Reading": [
+        "magnet-train-maul-s2-w7",
+        "i-got-four-yards-s2-w7",
+        "keep-the-mountain-s2-w7"
+      ],
+      "coverage": "Tessa Wren previewed the first meeting in Saffron. Jolt Train Ln, the Psirens’ No. 81, wrote the first-person companion in The Poke’s Tribune. Rowan Vale takes Saffron’s side and Dorian Pike takes Mt. Silver’s in their rivalry debate."
+    }
+  },
+  "storylines": {
+    "sunyshoreWatzon": {
+      "figures": {
+        "coach": "Karson Jones",
+        "formerQuarterback": "DeZhaun Watzon",
+        "successor": "Scar Abadie",
+        "formerClub": "sunyshore",
+        "receivingClub": "cerulean"
+      },
+      "week6": "Sunyshore traded Watzon to Cerulean after he started its first six games. Ellis Quill asked why Jones kept starting him. Jones said he wanted a larger sample of his play, saw a chance to acquire Scar, and considered the allegations a matter for people in other jobs. He invited fans to speak to him. His full response and Quill’s reply are appended to the original column.",
+      "week7": "Tyler Scarboro questioned why Watzon started and why another team traded for him. Samuel Kawell spoke about integrity. Trent Scarboro supported the trade. Connor McLarren said Mt. Silver removed Watzon from its draft board. Michael Dorrill said Mossdeep’s offseason trade talks with Sunyshore never included Watzon. Wilson Brantley kept the focus on Jubilife ahead of its game against Sunyshore.",
+      "openQuestions": "The allegations are serious, unspecified and unproven. The timing of the clubs’ knowledge, who reviewed the decisions, and what safeguards women fans can use remain open. Attribute statements, questions and judgments to their speakers. Record verified developments as the season proceeds.",
+      "reading": [
+        "the-questions-stay-in-sunyshore-s2-w6",
+        "thats-what-the-bench-is-for-s2-w7",
+        "sunyshore-at-jubilife-s2-w7"
+      ]
+    }
   }
 }

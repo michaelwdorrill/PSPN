@@ -1,0 +1,525 @@
+{
+  "season": 2,
+  "week": 7,
+  "nextWeek": 8,
+  "games": [
+    {
+      "gid": "2-08-celadon",
+      "away": "cerulean",
+      "home": "celadon",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 17,
+          "reason": "I saw Celadon beat Violet by three touchdowns. The Falcons did the same thing to Cerulean with five points to spare."
+        },
+        {
+          "author": "mara-voss",
+          "away": 16,
+          "home": 13,
+          "reason": "Watchog can stay home on the fake and still get to Gholdengo. I’d rush four and wait for the mistake."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 14,
+          "reason": "A second trip in two weeks for the Bloom would worry me. They’ve got a chance to settle in at home instead."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 6,
+          "home": 23,
+          "reason": "Six punts last week. Give the poor man the day off. I’ll take Arbok to get two short ones."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 13,
+          "home": 16,
+          "reason": "Heatmor is the best bet to leave his quarterback a short third down. That should be worth a field goal."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-rustboro",
+      "away": "lavaridge",
+      "home": "rustboro",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 27,
+          "reason": "Six makes six. My Way, Son’s 819 yards should be considerably closer to a thousand by closing time."
+        },
+        {
+          "author": "mara-voss",
+          "away": 17,
+          "home": 24,
+          "reason": "I’d send Stantler out early to make the linebacker run. Lavaridge can get something there, then it has to stop the run."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 14,
+          "home": 23,
+          "reason": "I can see Gibby getting his touchdown. I have rather less faith in anybody managing to keep TRODEBA off the board."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 7,
+          "home": 34,
+          "reason": "The Inferno had precisely 24 yards rushing. Rustboro can pick that up between the introductions and the anthem."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 10,
+          "home": 26,
+          "reason": "I like the Stone to take a little work off The Morthman after two interceptions. HEDMAN HIMSELF gets the extra carries."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-saffron",
+      "away": "goldenrod",
+      "home": "saffron",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 23,
+          "home": 31,
+          "reason": "The last time the Reds needed two, they got one. This time they get to meet No. 81 on the way in."
+        },
+        {
+          "author": "mara-voss",
+          "away": 28,
+          "home": 24,
+          "reason": "Run behind Metwae until a safety comes down. I like Alakazam throwing over that safety a great deal."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 24,
+          "home": 28,
+          "reason": "Manning’s gone 230 attempts without a pick. A short field would help the visitors enormously. I doubt they get one."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 34,
+          "home": 20,
+          "reason": "Put my name on the plaque. Garshawn gets his thousand and the champions get a lesson in what the west does for a living."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 27,
+          "home": 24,
+          "reason": "Gyarzalez gets the two modest completions that let McLarren keep the run available. Saffron spends the finish waiting for the ball."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-ecruteak",
+      "away": "cinnabar",
+      "home": "ecruteak",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 27,
+          "home": 30,
+          "reason": "Lavender at home. I’ve just spent a week learning how to say those three words in the right order."
+        },
+        {
+          "author": "mara-voss",
+          "away": 24,
+          "home": 31,
+          "reason": "I’m buying Cheep Caw at twenty carries again. Cinnabar needs to chase The Lavendirge and won’t get to pick the down."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 20,
+          "home": 28,
+          "reason": "Imagine telling Travis Scarboro he’d lose the game in which he got 54 and win two big ones with 28."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 35,
+          "home": 17,
+          "reason": "Four incompletions for Gardevoir last Sunday. Give Zoroark the extra work I asked for and this one’s over early."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 27,
+          "home": 23,
+          "reason": "Cinnabar can get the ball out to Beautifly before the outside rush turns the corner. I like the visitors to steal one."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-petalburg",
+      "away": "mauville",
+      "home": "petalburg",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 24,
+          "home": 13,
+          "reason": "The Dynamos have a positive scoring margin at 2–4. Petalburg’s best margin is the one by which it beat Oreburgh, two."
+        },
+        {
+          "author": "mara-voss",
+          "away": 17,
+          "home": 21,
+          "reason": "Three sacks in six outings. I’m giving Cryogonal time to pick his second read and the home team a divisional upset."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 20,
+          "home": 16,
+          "reason": "I’d trust a rested Gyarados to get Mauville through the difficult third downs that come with a road game after a break."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 31,
+          "home": 10,
+          "reason": "Arbok and Manectric have 673 yards between them. Get the ball downfield and stop making it so difficult."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 21,
+          "home": 17,
+          "reason": "Petalburg can give the secondary a scare. I’d still rather have Unfezant taking the handoffs with a lead to protect."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-hearthome",
+      "away": "cianwood",
+      "home": "hearthome",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 23,
+          "home": 17,
+          "reason": "The Crushers still have the win in Cinnabar. A single awful afternoon hasn’t talked me out of them yet."
+        },
+        {
+          "author": "mara-voss",
+          "away": 21,
+          "home": 24,
+          "reason": "Make Cianwood pass by putting a safety down over the run. Wugtrio can get another one if Drampa has to hurry."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 19,
+          "home": 13,
+          "reason": "I like a good back after a bad trip. Dodrio got all of nine carries last time and ought to have a few left."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 28,
+          "home": 14,
+          "reason": "Hearthome has given away 728 on the ground. Even the team that embarrassed me on the mountain can find a hundred in there."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 20,
+          "home": 16,
+          "reason": "Cianwood can keep the deep help where Kilowattrel is going if the Haunts can’t improve on 39 rushing yards."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-oreburgh",
+      "away": "fuchsia",
+      "home": "oreburgh",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 13,
+          "reason": "Four catches for 42 by Huntail accounted for more than half the passing yards. Try four more."
+        },
+        {
+          "author": "mara-voss",
+          "away": 7,
+          "home": 14,
+          "reason": "A week of practice getting the ball out against pressure isn’t enough. I’d make Fuchsia prove it can block five."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 10,
+          "reason": "Manectric needs about two opportunities to make my pick look perfectly reasonable. I hope they both arrive."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 3,
+          "home": 20,
+          "reason": "I refuse to watch another team give up four sacks and volunteer to throw the ball again. Miners in comfort."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 9,
+          "home": 16,
+          "reason": "The Miners have conceded 88 points in seven weeks. I expect them to make the visitors settle for kicks."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-viridian",
+      "away": "mossdeep",
+      "home": "viridian",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 42,
+          "home": 7,
+          "reason": "The Eclipse are averaging more than 46. I’m being very generous to the Titans here."
+        },
+        {
+          "author": "mara-voss",
+          "away": 48,
+          "home": 10,
+          "reason": "Sit on Ryan’s inside route and Jones will run past you. Stay back and Ninjaskamara gets another hundred."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 34,
+          "home": 13,
+          "reason": "Heatmor can use up a little of the afternoon. The remaining portion belongs to the visitors’ very deep receiving corps."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 30,
+          "home": 14,
+          "reason": "Voults has a pick in each of his last two games. I’ll give Dusknoir a souvenir and Mossdeep a fairly modest win."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 38,
+          "home": 6,
+          "reason": "The Titans won with ten completions at home. They’ll need twice that many to stay close to Voults."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-sunyshore",
+      "away": "azalea",
+      "home": "sunyshore",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 10,
+          "home": 28,
+          "reason": "I’ve tried to find a case for sixteen rushing yards against this front. I’m still looking."
+        },
+        {
+          "author": "mara-voss",
+          "away": 13,
+          "home": 27,
+          "reason": "Serp Gardener can gamble if the rush gets there with four. Azalea has to make that difficult very early."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 17,
+          "home": 24,
+          "reason": "I’d take the Swarm more seriously than the 0–4 start suggests. Slaughter’s a lot to ask of a tired defense late."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 6,
+          "home": 38,
+          "reason": "If a six-sack pass rusher can go get 158 yards on offense, just imagine what the receivers might do."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 14,
+          "home": 26,
+          "reason": "Watch the blocks from Lizzy if Slaughter gets the early handoffs again. The same look can buy Scar a touchdown later."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-pastoria",
+      "away": "veilstone",
+      "home": "pastoria",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 14,
+          "home": 20,
+          "reason": "I’ll take the club that lost by seven last week over the one that lost by 31. Call it an occupational hazard."
+        },
+        {
+          "author": "mara-voss",
+          "away": 21,
+          "home": 17,
+          "reason": "The Jaguars can make the Waves tackle Vigoroth in space. Two catches for 27 last time are worth revisiting."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 17,
+          "home": 14,
+          "reason": "Brantley’s first win came with a running game he was pleased to claim. Give Conkeldurr another five carries here."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 10,
+          "home": 27,
+          "reason": "Pastoria already owns a 41-point win at home. I’m allowing for the fact this opponent will actually score."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 16,
+          "home": 23,
+          "reason": "Floatzel can stay on the field for the passing downs. That’s the matchup I trust late in a close game."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-blackthorn",
+      "away": "violet",
+      "home": "blackthorn",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 13,
+          "home": 35,
+          "reason": "I’m committed to ten carries for Furret. With the way Violet defends the run he might get the afternoon off after that."
+        },
+        {
+          "author": "mara-voss",
+          "away": 14,
+          "home": 31,
+          "reason": "If Simeon Ice is going to get seven catches again, make Violet defend the whole width of the field first."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 17,
+          "home": 26,
+          "reason": "I’ll give Iron Jugulis a couple of good drives. I’m still waiting for a second dependable target to finish them."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 7,
+          "home": 45,
+          "reason": "The last time Blackthorn was home it scored 66. I’ve taken three touchdowns off for good behavior."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 10,
+          "home": 34,
+          "reason": "One interception in 257 passes makes it hard for the Falcons to find the short field they badly need."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-pewter",
+      "away": "fortree",
+      "home": "pewter",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 23,
+          "home": 20,
+          "reason": "Maractus has made fourteen field goals. I’m asking for three more and another interesting finish for the Rockers."
+        },
+        {
+          "author": "mara-voss",
+          "away": 21,
+          "home": 17,
+          "reason": "Floatzel got 69 yards without the benefit of a run longer than fifteen. Repeat that and the linebackers have to bite."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 17,
+          "home": 19,
+          "reason": "Pewter’s last two home defeats cost three points combined. I’ll take Medicham to put one difficult third down beyond Rabsca."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 27,
+          "home": 10,
+          "reason": "I have said everything I intend to say in praise of Pewter this week. Fearow gets an eighth touchdown."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 20,
+          "home": 16,
+          "reason": "Four breakups last time from Kingdra. I like the Skyhawks to force two kicks when the Rockers get close."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-mahogany",
+      "away": "dewford",
+      "home": "mahogany",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 20,
+          "home": 13,
+          "reason": "Dewford held Rustboro to one offensive touchdown. I don’t imagine the Frost will find the work any easier."
+        },
+        {
+          "author": "mara-voss",
+          "away": 14,
+          "home": 17,
+          "reason": "I’d run directly at the edge of the Breakers’ front with Gabite until somebody tips which safety is coming."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 13,
+          "home": 23,
+          "reason": "Two straight wins for the Frost and three field goals last week for Aromatisse. I’ll have another three, please."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 24,
+          "home": 14,
+          "reason": "If Meowscarada has to score again, so be it. I like the Breakers to get the quarterback involved this time."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 16,
+          "home": 20,
+          "reason": "The Frost got 154 on the ground last week. Take forty off that and I’d still give them the advantage."
+        }
+      ]
+    },
+    {
+      "gid": "2-08-snowpoint",
+      "away": "canalave",
+      "home": "snowpoint",
+      "picks": [
+        {
+          "author": "rowan-vale",
+          "away": 27,
+          "home": 9,
+          "reason": "Twenty-one sacks against a club that’s given up seventeen. The home crowd may want to arrange an early dinner."
+        },
+        {
+          "author": "mara-voss",
+          "away": 24,
+          "home": 10,
+          "reason": "Keep a back in and I’d drop the outside man underneath Gastrodon. Drampa will have to wait for a second route."
+        },
+        {
+          "author": "ellis-quill",
+          "away": 21,
+          "home": 13,
+          "reason": "Xatu can make this interesting with another interception. I’d still give Empoleon the better afternoon in the cold."
+        },
+        {
+          "author": "dorian-pike",
+          "away": 31,
+          "home": 3,
+          "reason": "Two sacks all year from Snowpoint. Empoleon has time to learn both Grafaiai’s numbers and send them handwritten invitations."
+        },
+        {
+          "author": "tessa-wren",
+          "away": 23,
+          "home": 10,
+          "reason": "Canalave got four catches for seventy from Arcanine last week. That’s enough to make a safety hesitate on the run."
+        }
+      ]
+    }
+  ]
+}

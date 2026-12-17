@@ -3243,6 +3243,143 @@
           "team": "violet"
         }
       ]
+    },
+    {
+      "key": "s2-w7",
+      "season": 2,
+      "week": 7,
+      "focus": "LB",
+      "powerTheme": "Three left standing, and one of them has to take the train",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 2,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 3,
+          "team": "rustboro"
+        },
+        {
+          "rank": 4,
+          "team": "saffron"
+        },
+        {
+          "rank": 5,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 6,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 7,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 8,
+          "team": "cianwood"
+        },
+        {
+          "rank": 9,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 10,
+          "team": "vermilion"
+        },
+        {
+          "rank": 11,
+          "team": "canalave"
+        },
+        {
+          "rank": 12,
+          "team": "hearthome"
+        },
+        {
+          "rank": 13,
+          "team": "fortree"
+        },
+        {
+          "rank": 14,
+          "team": "eterna"
+        },
+        {
+          "rank": 15,
+          "team": "azalea"
+        },
+        {
+          "rank": 16,
+          "team": "pewter"
+        },
+        {
+          "rank": 17,
+          "team": "dewford"
+        },
+        {
+          "rank": 18,
+          "team": "olivine"
+        },
+        {
+          "rank": 19,
+          "team": "mahogany"
+        },
+        {
+          "rank": 20,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 21,
+          "team": "pastoria"
+        },
+        {
+          "rank": 22,
+          "team": "mauville"
+        },
+        {
+          "rank": 23,
+          "team": "veilstone"
+        },
+        {
+          "rank": 24,
+          "team": "viridian"
+        },
+        {
+          "rank": 25,
+          "team": "petalburg"
+        },
+        {
+          "rank": 26,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 27,
+          "team": "celadon"
+        },
+        {
+          "rank": 28,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 29,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 30,
+          "team": "cerulean"
+        },
+        {
+          "rank": 31,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 32,
+          "team": "violet"
+        }
+      ]
     }
   ]
 }

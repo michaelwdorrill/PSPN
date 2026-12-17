@@ -1,0 +1,21 @@
+# Commissioning PSPN player illustrations
+
+## Start with the cast
+
+Use the game-week roster and box score. Write down the player ID, nickname, species, current form, team, kit colors, jersey number and the moment the story describes. Check the home field. For an archive scene, use the roster and uniform from that game. A player’s depth-chart position can differ from the job they did on the play.
+
+Attach the matching species image as a visual reference. The local roster sprite works for many players. A higher-resolution species reference helps with faces and anatomy when the sprite is ambiguous. For regional forms, verify the reference against the shape and markings in the roster. Coach portraits live in the portraits directory.
+
+## Give the painter a scene
+
+Ask for a fresh, wide watercolor, ink or gouache sports illustration. Name the Pokémon directly. Specify what it is doing, its kit and a single recognizable detail of the setting. Draw the football within reach of the species’ actual anatomy. A ball can sit on the turf beside a player waiting for a carry. Leave enough room for the ears, wings, tail and ball in the published frame.
+
+Start with a single featured player when the story turns on an individual. Additional players need their own verified cast entries, including opponents and figures at the edge of the field. Distant fans can be loose marks in the stands. Reserve human likenesses for coaches and spectators. Use the approved paintings to guide the style and commission a new composition for every assignment.
+
+For example, the Week 7 Blackthorn column called for Furret in navy No. 21, waiting beside an empty bench in Lavender, with a football beside his curled tail. For The Poke’s Tribune, open with a monochrome environmental portrait. Jolt Train Ln wore Saffron No. 81 beside a rain-streaked train window.
+
+## Retry and proof
+
+Retry a failed commission. If the likeness drifts, supply a clearer reference and simplify the action or camera angle. Another verified player can carry the scene when the article gives that player a meaningful role. Keep a requested portrait attached to its named subject. For an otherwise good image with invented players, edit the affected area and check the revised frame.
+
+Inspect the finished painting at full size. Check species, form, anatomy, jersey, colors, venue and every identifiable figure against the cast. Check the crop, caption and article placement in the site and PDF. Keep a record of the approved file, player and article so an image move carries its caption and alt text with it. Check the archive for artwork already used before publishing.

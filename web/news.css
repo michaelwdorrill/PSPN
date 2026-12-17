@@ -96,3 +96,18 @@ a.issue-download:hover {background:#96122c;color:white;text-decoration:none}
 @media (max-width:380px) {
  .marquee-previews h2 {font-size:20px}
 }
+
+.marquee-grid:has(> :nth-child(3):last-child) { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.series-links {display:grid;gap:12px;border-top:4px solid var(--red);padding:18px 0 0;margin-top:32px;font:700 17px/1.25 Arial,sans-serif}
+.series-links strong {color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.series-links a:hover {text-decoration:underline}
+@media (max-width:1100px) {
+ .marquee-grid:has(> :nth-child(3):last-child) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ .marquee-grid:has(> :nth-child(3):last-child) > :first-child {grid-column:1/-1}
+}
+@media (max-width:610px) {
+ .marquee-grid:has(> :nth-child(3):last-child) {grid-template-columns:minmax(0,1fr)}
+}
+
+.tribune .article-heading .kicker{display:inline-block;color:inherit;text-transform:none;font:italic bold clamp(22px,3vw,32px)/1.2 Georgia,serif;letter-spacing:-.045em;border-block:2px solid;padding:5px 0;margin-bottom:12px}
+.tribune .article-heading h1{font-family:Georgia,serif;letter-spacing:-.045em}
