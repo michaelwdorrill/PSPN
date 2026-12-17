@@ -4,7 +4,7 @@
 
 Use the game-week roster and box score. Write down the player ID, nickname, species, current form, team, kit colors, jersey number and the moment the story describes. Check the home field. For an archive scene, use the roster and uniform from that game. A player’s depth-chart position can differ from the job they did on the play.
 
-Attach the matching species image as a visual reference. The local roster sprite works for many players. A higher-resolution species reference helps with faces and anatomy when the sprite is ambiguous. For regional forms, verify the reference against the shape and markings in the roster. Coach portraits live in the portraits directory.
+Attach the matching species image as a visual reference. The local roster sprite works for many players. A higher-resolution species reference helps with faces and anatomy when the sprite is ambiguous. For regional forms, verify the reference against the shape and markings in the roster. Find the local sprite under `web/assets/sprites/<league-species-id>.png`. For a larger model sheet, use the matching [PokéAPI official-artwork PNG](https://github.com/PokeAPI/sprites/tree/master/sprites/pokemon/other/official-artwork). Week 7 used `65.png` for Josh Alakazam and `162.png` for Furret. Inspect the downloaded image and pass its path in ImageGen’s `referenced_image_paths` with the new scene prompt. Check the mapping for regional forms, whose league and PokéAPI IDs can differ. Coach portraits live in the portraits directory.
 
 ## Give the painter a scene
 
