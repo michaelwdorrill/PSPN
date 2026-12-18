@@ -6,11 +6,13 @@ Use the game-week roster and box score. Write down the player ID, nickname, spec
 
 Attach the matching species image as a visual reference. The local roster sprite works for many players. A higher-resolution species reference helps with faces and anatomy when the sprite is ambiguous. For regional forms, verify the reference against the shape and markings in the roster. Find the local sprite under `web/assets/sprites/<league-species-id>.png`. For a larger model sheet, use the matching [PokéAPI official-artwork PNG](https://github.com/PokeAPI/sprites/tree/master/sprites/pokemon/other/official-artwork). Week 7 used `65.png` for Josh Alakazam and `162.png` for Furret. Inspect the downloaded image and pass its path in ImageGen’s `referenced_image_paths` with the new scene prompt. Check the mapping for regional forms, whose league and PokéAPI IDs can differ. Coach portraits live in the portraits directory.
 
+Check the individual player’s entry in `characters.json` for a shiny designation. Mossdeep QB George Drampa (p2453, No. 6) has a honey-gold back and neck, cream underside, white mane and indigo eye markings. Use his [shiny color reference](player-references/shiny/780.png) when commissioning a painting and the shiny sprite for his box score.
+
 ## Give the painter a scene
 
 Ask for a fresh, wide watercolor, ink or gouache sports illustration. Name the Pokémon directly. Specify what it is doing, its kit and a single recognizable detail of the setting. Draw the football within reach of the species’ actual anatomy. A ball can sit on the turf beside a player waiting for a carry. Leave enough room for the ears, wings, tail and ball in the published frame.
 
-Start with a single featured player when the story turns on an individual. Additional players need their own verified cast entries, including opponents and figures at the edge of the field. Distant fans can be loose marks in the stands. Reserve human likenesses for coaches and spectators. Use the approved paintings to guide the style and commission a new composition for every assignment.
+Start with a single featured player when the story turns on an individual. Additional players need their own verified cast entries, including opponents and figures at the edge of the field. Give readers a view from the stands as well as the field. Paint the home crowd, the traveling section or a coach at work where they have a part in the story. Bring individual supporters into the foreground when their reaction is the subject. Reserve human likenesses for coaches and spectators. Use the approved paintings to guide the style and commission a new composition for every assignment.
 
 For example, the Week 7 Blackthorn column called for Furret in navy No. 21, waiting beside an empty bench in Lavender, with a football beside his curled tail. For The Poke’s Tribune, open with a monochrome environmental portrait. Jolt Train Ln wore Saffron No. 81 beside a rain-streaked train window.
 

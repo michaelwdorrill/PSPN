@@ -354,7 +354,7 @@
         "goldenrod",
         "saffron"
       ],
-      "history": "The first great IFL rivalry. Both first-season games took place at Mt. Silver. In Week 15 the Reds won 36–33 on Adam Venutieri’s fifth field goal with five seconds left. In the Kanto–Johto final Saffron won 38–27 after converting fourth and seven and stopping fourth and two. The Reds took fifteen sacks across the two games. Season 2 Week 8 is their first meeting in Saffron.",
+      "history": "The first great IFL rivalry. Both first-season games took place at Mt. Silver. In Week 15 the Reds won 36–33 on Adam Venutieri’s fifth field goal with five seconds left. In the Kanto–Johto final Saffron won 38–27 after converting fourth and seven and stopping fourth and two. The Reds took fifteen sacks across the two games. Saffron won the first Maul played at home, 34–13 in Season 2 Week 8. Brothers Niley and NeMarcus Tare intercepted Josh Alakazam, and NeMarcus scored on his return. Connor McLarren said Niley’s interception killed a must-have drive and his brother’s essentially ended the game. McLarren said the Reds had anticipated Saffron’s focus on Garshawn Lynch as a runner and expected the teams to meet again in the playoffs.",
       "identity": "Cold western mountain town with a regional working community and game crowds larger than the town itself. Warm eastern city with old and new money. Play with the western good guys and the black-coated eastern villains as fan banter. Keep private exchanges off the record. No evidence of bounties or deliberate injuries.",
       "season1GameIds": [
         "1-15-goldenrod",
@@ -366,7 +366,8 @@
         "i-got-four-yards-s2-w7",
         "keep-the-mountain-s2-w7"
       ],
-      "coverage": "Tessa Wren previewed the first meeting in Saffron. Jolt Train Ln, the Psirens’ No. 81, wrote the first-person companion in The Poke’s Tribune. Rowan Vale takes Saffron’s side and Dorian Pike takes Mt. Silver’s in their rivalry debate."
+      "coverage": "Tessa Wren previewed the first meeting in Saffron. Jolt Train Ln, the Psirens’ No. 81, wrote the first-person companion in The Poke’s Tribune. Rowan Vale takes Saffron’s side and Dorian Pike takes Mt. Silver’s in their rivalry debate.",
+      "week8SaffronAccount": "Trent Scarboro said Deacon Pones asked during the bye to try left end after watching NeMarcus Tare and Jolt Train Ln. Pones recorded four sacks in the Maul. Scarboro recalled seeing the newly evolved Jolvin Harison running alongside the Magnet Train with Jolt after practice. He encouraged Archam Manning to look for Jolvin. After the win he spoke of taking flowers to the injured Plusico Buress and getting a Pepsi with Connor McLarren."
     }
   },
   "storylines": {
@@ -385,7 +386,8 @@
         "the-questions-stay-in-sunyshore-s2-w6",
         "thats-what-the-bench-is-for-s2-w7",
         "sunyshore-at-jubilife-s2-w7"
-      ]
+      ],
+      "week8": "Asked what a hypothetical supporter could have done while Watzon was starting, Jones said she could come to him. He described sitting down and asking about her ties to the team, said one player could be a symptom of a larger problem, and hoped the last two games made her prouder. He did not identify anyone else who would review a concern or an escalation process. The exchange describes a hypothetical conversation."
     }
   }
 }
