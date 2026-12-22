@@ -3654,6 +3654,143 @@
           "team": "violet"
         }
       ]
+    },
+    {
+      "key": "s2-w10",
+      "season": 2,
+      "week": 10,
+      "focus": "top32",
+      "powerTheme": "The two perfect teams have company",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "rustboro"
+        },
+        {
+          "rank": 3,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 4,
+          "team": "saffron"
+        },
+        {
+          "rank": 5,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 6,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 7,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 8,
+          "team": "cianwood"
+        },
+        {
+          "rank": 9,
+          "team": "vermilion"
+        },
+        {
+          "rank": 10,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 11,
+          "team": "fortree"
+        },
+        {
+          "rank": 12,
+          "team": "hearthome"
+        },
+        {
+          "rank": 13,
+          "team": "mauville"
+        },
+        {
+          "rank": 14,
+          "team": "canalave"
+        },
+        {
+          "rank": 15,
+          "team": "eterna"
+        },
+        {
+          "rank": 16,
+          "team": "olivine"
+        },
+        {
+          "rank": 17,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 18,
+          "team": "veilstone"
+        },
+        {
+          "rank": 19,
+          "team": "cerulean"
+        },
+        {
+          "rank": 20,
+          "team": "pewter"
+        },
+        {
+          "rank": 21,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 22,
+          "team": "dewford"
+        },
+        {
+          "rank": 23,
+          "team": "azalea"
+        },
+        {
+          "rank": 24,
+          "team": "mahogany"
+        },
+        {
+          "rank": 25,
+          "team": "petalburg"
+        },
+        {
+          "rank": 26,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 27,
+          "team": "viridian"
+        },
+        {
+          "rank": 28,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 29,
+          "team": "pastoria"
+        },
+        {
+          "rank": 30,
+          "team": "celadon"
+        },
+        {
+          "rank": 31,
+          "team": "violet"
+        },
+        {
+          "rank": 32,
+          "team": "snowpoint"
+        }
+      ]
     }
   ]
 }
