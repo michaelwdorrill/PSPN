@@ -3791,6 +3791,143 @@
           "team": "snowpoint"
         }
       ]
+    },
+    {
+      "key": "s2-w11",
+      "season": 2,
+      "week": 11,
+      "focus": "needs",
+      "powerTheme": "The last unbeaten has some explaining to do",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 3,
+          "team": "saffron"
+        },
+        {
+          "rank": 4,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 5,
+          "team": "rustboro"
+        },
+        {
+          "rank": 6,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 7,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 8,
+          "team": "cianwood"
+        },
+        {
+          "rank": 9,
+          "team": "fortree"
+        },
+        {
+          "rank": 10,
+          "team": "vermilion"
+        },
+        {
+          "rank": 11,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 12,
+          "team": "canalave"
+        },
+        {
+          "rank": 13,
+          "team": "eterna"
+        },
+        {
+          "rank": 14,
+          "team": "mauville"
+        },
+        {
+          "rank": 15,
+          "team": "hearthome"
+        },
+        {
+          "rank": 16,
+          "team": "olivine"
+        },
+        {
+          "rank": 17,
+          "team": "cerulean"
+        },
+        {
+          "rank": 18,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 19,
+          "team": "pewter"
+        },
+        {
+          "rank": 20,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 21,
+          "team": "veilstone"
+        },
+        {
+          "rank": 22,
+          "team": "azalea"
+        },
+        {
+          "rank": 23,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 24,
+          "team": "petalburg"
+        },
+        {
+          "rank": 25,
+          "team": "dewford"
+        },
+        {
+          "rank": 26,
+          "team": "mahogany"
+        },
+        {
+          "rank": 27,
+          "team": "fuchsia"
+        },
+        {
+          "rank": 28,
+          "team": "viridian"
+        },
+        {
+          "rank": 29,
+          "team": "pastoria"
+        },
+        {
+          "rank": 30,
+          "team": "celadon"
+        },
+        {
+          "rank": 31,
+          "team": "violet"
+        },
+        {
+          "rank": 32,
+          "team": "snowpoint"
+        }
+      ]
     }
   ]
 }
