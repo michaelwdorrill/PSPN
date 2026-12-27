@@ -1,4 +1,4 @@
-// Assemble the venue part of an illustration commission. No changes to the edition.
+// Assemble venue and team references without changing the edition.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const content = fileURLToPath(new URL('../content/', import.meta.url));
 const canon = path.join(content, 'canon');
 const read = file => JSON.parse(fs.readFileSync(file, 'utf8'));
-const { venues } = read(path.join(canon, 'world.json'));
+const { venues, teamMarks } = read(path.join(canon, 'world.json'));
 
 export function venueBrief(game, view) {
   // Older Indigo Bowl snapshots assign a home team without a neutral flag.
@@ -43,11 +43,19 @@ export function commission(gid, view, file) {
   const games = editions.flatMap(e => [...(e.games ?? []), ...(e.nextGames ?? [])]);
   const game = games.find(g => g.gid === gid);
   if (!game) throw new Error(`Game ${gid} is missing from this edition. Check the ID or supply an edition file.`);
-  return venueBrief(game, view) ?? {
+  const brief = venueBrief(game, view) ?? {
     venue: null,
     note: 'Check the actual site for this game. No home venue references selected.',
     referenced_image_paths: []
   };
+  // A club's mark travels with it, even when the site is neutral or unknown.
+  for (const key of new Set([game.home, game.away])) {
+    if (!Object.hasOwn(teamMarks, key)) continue;
+    const { reference, prompt } = teamMarks[key];
+    brief.prompt = [brief.prompt, prompt].filter(Boolean).join(' ');
+    brief.referenced_image_paths.push(fs.realpathSync(path.join(canon, reference)));
+  }
+  return brief;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

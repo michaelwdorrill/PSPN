@@ -16,7 +16,7 @@ Preserve the close fade, neatly edged beard and black wraparound frames with ora
 
 ### Michael Dorrill · Mossdeep
 
-Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
+Keep the shaved head, close beard and glasses. The cream cable-knit sweater, burgundy team jacket and headset establish his sideline silhouette. If a team patch is visible, follow the [Eclipse reference](../team-references/mossdeep.png). Show his Saban-esque intensity through a specific correction. He might hold two fingers an inch apart over a play sheet to show how close a player came to getting the assignment right. [Michael’s portrait](michael-dorrill.webp)
 
 ### Travis Scarboro · Lavender Wails
 

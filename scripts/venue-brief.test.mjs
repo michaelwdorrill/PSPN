@@ -15,10 +15,22 @@ function fromEdition(gid, view, week) {
 test('the host determines the stadium for both previews and recaps', () => {
   const preview = fromEdition('2-12-mossdeep', 'north', 11);
   assert.equal(preview.venue, 'Mossdeep Bay Stadium');
-  assert.deepEqual(images(preview), ['north.jpg', 'field.png']);
-  assert.deepEqual(images(fromEdition('2-11-mossdeep', 'south', 11)), ['south.jpg', 'field.png']);
-  assert.deepEqual(images(fromEdition('2-01-fortree', 'north', 1)), []);
+  assert.deepEqual(images(preview), ['north.jpg', 'field.png', 'mossdeep.png']);
+  assert.deepEqual(images(fromEdition('2-11-mossdeep', 'south', 11)), ['south.jpg', 'field.png', 'mossdeep.png']);
+  assert.deepEqual(images(fromEdition('2-01-pewter', 'north', 1)), []);
   assert.throws(() => fromEdition('unlisted', 'north', 11), /missing from this edition/);
+});
+
+test('Mossdeep takes its mark on the road and to the Indigo Bowl without its stadium', () => {
+  const away = fromEdition('2-01-fortree', 'north', 1);
+  const bowl = commission('1-indigo-lg-saffron', 'north', path.join(root, 'content/editions/season-1/week-22.json'));
+  for (const brief of [away, bowl]) {
+    assert.equal(brief.venue, null);
+    assert.deepEqual(images(brief), ['mossdeep.png']);
+    assert.match(brief.prompt, /upper right.*one white lens flare/);
+    assert.doesNotMatch(brief.prompt, /Mossdeep Bay Stadium/);
+    assert.ok(fs.statSync(brief.referenced_image_paths[0]).size > 0);
+  }
 });
 
 test('special sites do not inherit a nominal home field', () => {

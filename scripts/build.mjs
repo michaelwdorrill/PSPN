@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),out=path.join(root,'public');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
@@ -60,6 +61,13 @@ for(const {data}of editions){audit(data);assert.equal(data.editions.length,1);co
 }
 assert(fs.existsSync(path.join(out,'edition.json')),'Latest edition is missing');archive.editions.sort((a,b)=>b.season-a.season||b.week-a.week);fs.writeFileSync(path.join(out,'archive.json'),JSON.stringify(archive,null,2)+'\n');fs.writeFileSync(path.join(out,'.nojekyll'),'');
 const current=read(path.join(out,'edition.json')),e=current.editions[0];
+// Keep the shared icon when a new weekly export brings its own artwork.
+const {teamMarks}=read(path.join(root,'content/canon/world.json'));
+for(const [key,mark] of Object.entries(teamMarks)){
+ assert.equal(current.teams[key]?.logoUrl,mark.icon,`Check the approved ${key} logo path`);
+ const svg=fs.readFileSync(path.join(out,mark.icon),'utf8').replaceAll('\r\n','\n');
+ assert.equal(createHash('sha256').update(svg).digest('hex'),mark.iconSha256,`Restore the approved ${key} badge or register its replacement in world.json`);
+}
 const recaps=e.articles.filter(a=>a.type==='recap');
 assert.equal(recaps.length,e.stories.length);
 if(e.week>=5)assert(e.articles.every(a=>a.art?.src),'Every current article requires bound cover artwork');

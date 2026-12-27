@@ -26,7 +26,7 @@ Use this setting for future games played here, including illustrations about the
 
 ![Approved field plan, north at left, with both end zones, eclipse, yard numbers and sideline details](field.png)
 
-The [field plan](field.png) settles any differences in the perspective paintings. Rotate it with the camera. North is on the **left** of this sheet.
+Use the [field plan](field.png) for placement and the [approved Eclipse artwork](../../team-references/mossdeep.png) for the mark at midfield and anywhere else it appears in the stadium. Rotate the field plan with the camera. North is on the **left** of this sheet.
 
 - **End zones** use gold block letters with plum shadows on nearly black plum. MOSSDEEP sits below the north gate and ECLIPSE marks the south end. A gold ring sits in each corner.
 - **Midfield** has a dark plum eclipse at the 50 with a fine gold rim. Intensify the halo only at the upper right, with a single lens flare and no flames.

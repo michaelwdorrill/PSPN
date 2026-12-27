@@ -22,6 +22,7 @@ Pushes to main build, validate and deploy the public directory to GitHub Pages. 
 - content/canon/universities.json: 136 programs in ten regional conferences, frozen against 2026 football membership. Real-school mappings are authoring reference only.
 - content/canon/editorial-history.json: published power rankings, themes and draft rotation.
 - [Mossdeep Bay Stadium](content/canon/venues/mossdeep/README.md) is the Eclipse home field. Its approved angles and field plan guide game illustrations for both teams.
+- The [Mossdeep master](content/canon/team-references/mossdeep.png) travels with the team. Keep the [site badge](web/assets/logos/mossdeep.svg) at its shared URL when importing weekly data. Use the [team mark instructions](content/canon/player-art.md#match-the-team-mark) for art.
 - content/articles/: authored prose and structured rankings, previews and draft boards.
 - content/predictions/: the five writers’ score picks, retained unchanged after publication.
 - content/editions/: complete frozen reader-facing editions, including genuine game logs, box scores, standings and article content.
