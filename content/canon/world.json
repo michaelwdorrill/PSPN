@@ -24,7 +24,7 @@
     "mossdeep": {
       "reference": "team-references/mossdeep.png",
       "icon": "assets/logos/mossdeep.svg",
-      "iconSha256": "fdcfd5db2cfeb74f4ccb90174b8b61b1a9505585fc019f33e2d58a7265bc6439",
+      "iconSha256": "7971939e3f368395c50d52093288e95a8557869a3752165e7f6b7dea47f38873",
       "prompt": "Where a Mossdeep mark is visible, match mossdeep.png in PSPN's painted style. Use a deep plum disk with a fine gold rim. Only the upper right has a warm pink and gold halo and one white lens flare with a fine diagonal tail toward the center. Keep the rest of the disk clear. Omit the old crescent, sun spikes, flames and website badge frame. This reference governs marks on uniforms, signage and field paint even when older examples differ. Keep the host's own field markings at away games."
     }
   },

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <title>Mossdeep Eclipse</title>
   <path fill="#c2448f" stroke="#612247" stroke-width="6" stroke-linejoin="round" paint-order="stroke" d="M21.1 5.7L42.9 5.7L58.3 21.1L58.3 42.9L42.9 58.3L21.1 58.3L5.7 42.9L5.7 21.1Z"/>
-  <path fill="none" stroke="#f4d35e" stroke-width="1.6" stroke-linejoin="round" d="M21.1 5.7L42.9 5.7L58.3 21.1L58.3 42.9L42.9 58.3L21.1 58.3L5.7 42.9L5.7 21.1Z"/>
   <path fill="#ff386f" d="M21.95 14.59C34.8 7.17 55.1 10.6 55.1 30.9Q55.1 37.6 49.41 42.05Z"/>
   <circle cx="32" cy="32" r="19.1" fill="#260520" stroke="#f4d35e" stroke-width="2"/>
   <path fill="#ffe58a" d="M29.4 13.1A19.6 19.6 0 0 1 50.9 34.6Q48.4 15.6 29.4 13.1Z"/>
   <path fill="#fff" d="M45.7 11.6L46.8 16L50.2 13.8L48.2 17.4L53.6 18.7L47.5 19.8L45.7 26.4L44.4 21.1L29.2 33.8L42.9 19.8L36.8 18.7L43.9 17.2Z"/>
+  <path fill="none" stroke="#f4d35e" stroke-width="1.6" stroke-linejoin="round" d="M21.1 5.7L42.9 5.7L58.3 21.1L58.3 42.9L42.9 58.3L21.1 58.3L5.7 42.9L5.7 21.1Z"/>
 </svg>
