@@ -1,0 +1,114 @@
+{
+  "direction": "Paint a fresh PSPN sports illustration. Use these references only for the building, sightlines and field paint. Follow the game brief for light, weather, Pokémon athletes, kits and spectators. Ignore design labels, sample players, numbers, scores and clocks. Show only verified game information on screens or use abstract plum and gold graphics.",
+  "paint": "Use the visible part of the field plan. Gold MOSSDEEP at the north gate and ECLIPSE at the south end on nearly black plum with gold corner rings. At the 50, a dark plum eclipse has a thin gold rim, stronger warm halo and one glint at upper right, without flames. Keep the white hashes, slashed zeros, small paired gold arrows and sideline rings.",
+  "views": {
+    "north": {
+      "images": ["north.jpg", "field.png"],
+      "prompt": "Look north downfield from the ECLIPSE end. Behind MOSSDEEP, one circular gold portal frames real water and a distant rocket and gantry. The crowd dips behind the posts and rises under two curved video boards. Leave slim dark gaps between the boards, ring, stands and canopy."
+    },
+    "sideline": {
+      "images": ["sideline.jpg", "field.png"],
+      "prompt": "From turf level on the home sideline, look diagonally toward the north end. The single gold portal frames water and hills. The rocket is out of view. Two curved boards with narrow dark borders follow the lower bowl down toward the posts. Keep the play in the foreground."
+    },
+    "corner": {
+      "images": ["corner.jpg", "field.png"],
+      "prompt": "From an upper corner, see the field diagonally beneath a gold roof rim. The two screens wrap around the north gate, separated by slim dark gaps from its gold lining. The opening reveals bay and hills. The rocket is out of frame."
+    },
+    "south": {
+      "images": ["south.jpg", "field.png"],
+      "prompt": "Look south from above the MOSSDEEP end. Continuous steep plum stands wrap around the ECLIPSE end below narrow magenta club ribbons and the gold canopy rim. The gate, screens and launch pad are all behind the viewer."
+    },
+    "boards": {
+      "images": ["boards.jpg", "field.png"],
+      "prompt": "Face the north gate head-on. Two curved screens follow the stands, roof and gold opening with a small dark reveal all around. Keep the rocket visible across the bay through the center. Replace all example data. For a verified play, use score and game clock on the left, live action, down, distance and play clock on the right."
+    },
+    "field": {
+      "images": ["field.png"],
+      "prompt": "Use the turf layout for a close detail or overhead view. North is on the left in this plan. Rotate the entire layout to the camera. Omit the diagram furniture and labels."
+    },
+    "map": {
+      "images": ["map.jpg"],
+      "prompt": "Stadium Island is surrounded by water. Downtown is west across West Bridge. South Bridge, midfield, north gate, the channel between the two ferry piers and the Space Center line up south to north. Label the venue Mossdeep Bay Stadium if a label is needed."
+    },
+    "island": {
+      "images": ["island.jpg"],
+      "prompt": "Look north over South Bridge from the hillside station district. Keep water around the stadium, downtown on the west bank and the Space Center across the bay on the same axis as the field."
+    },
+    "aerial": {
+      "images": ["aerial.jpg"],
+      "prompt": "Look north from high above the station at dusk. South Bridge leads straight to the island. Beyond the stadium, twin piers point across open water to the Space Center. West Bridge comes in from the left."
+    },
+    "west-bridge": {
+      "images": ["west-bridge.jpg"],
+      "prompt": "Walk from downtown east across West Bridge toward the glass sideline entrance. Keep the palm-lined island separate from the city shore."
+    },
+    "roof": {
+      "images": ["roof.jpg"],
+      "prompt": "Trace both edges of the open graphite canopy with a fine continuous line of warm gold light. Let the glass concourses glow below the outer ring."
+    },
+    "waterfront": {
+      "images": ["waterfront.jpg"],
+      "prompt": "Follow the palm-lined waterfront walk along the curved glazed facade, dark horizontal louvers, deep plum eclipse banners and gold canopy edge."
+    },
+    "piers": {
+      "images": ["piers.jpg"],
+      "prompt": "Show the twin ferry piers from the water, leading to a shared landing at the gold circle cut through the dark north wall. Keep the center channel clear."
+    },
+    "arrival": {
+      "images": ["arrival.jpg"],
+      "prompt": "Arrive on foot from the ferry, looking south through the gold gate toward the field. The crowd splits at the landing. The Space Center is behind the viewer."
+    },
+    "bay": {
+      "images": ["bay.jpg"],
+      "prompt": "Look north out of the gate from the center rail. Between the two ferry piers see the launch pad across the water. Both boats are docked on the outside edges."
+    },
+    "harbor-lock": {
+      "images": ["harbor-lock.jpg"],
+      "prompt": "In Section 111, curve the reflecting pool past flowering trees and clear windows onto the bay. Use ivory station ribs, deep plum and warm gold accents. Keep the view free of holograms."
+    },
+    "engine-hall": {
+      "images": ["engine-hall.jpg"],
+      "prompt": "In Section 114 a rocket engine hangs above the island counter. Amber menus draw queues into side bays off the open central walk."
+    },
+    "field-gallery": {
+      "images": ["field-gallery.jpg", "field.png"],
+      "prompt": "In Section 136 repeat the illuminated Airlock ribs beside the open rail with views of play. Food counters sit between the ribs opposite the field."
+    },
+    "launch-gallery": {
+      "images": ["launch-gallery.jpg"],
+      "prompt": "On the upper promenade, outward-leaning windows overlook the shore and launch pad. Curved benches face the glass beside a flight display."
+    },
+    "sideline-box": {
+      "images": ["sideline-box.jpg", "field.png"],
+      "prompt": "Put the field-level front row directly behind the home bench at player height, with a wide live-feed monitor inside the box."
+    },
+    "loge": {
+      "images": ["loge.jpg", "field.png"],
+      "prompt": "Show the open club loge with a shared walnut ledge above a glass rail, overlooking the lower bowl."
+    },
+    "suite": {
+      "images": ["suite.jpg", "field.png"],
+      "prompt": "Look out of the midfield suite over the 50. A sliding glass wall opens the lounge to the front row. A curved sofa faces the bar."
+    },
+    "command-suite": {
+      "images": ["command-suite.jpg", "field.png"],
+      "prompt": "The rounded window opposite the gate aligns the posts, midfield eclipse and launch pad across the bay. Keep the replay monitors low."
+    },
+    "locker-room": {
+      "images": ["locker-room.jpg"],
+      "prompt": "Curve the home lockers around an open floor. The gap in the overhead light ring leads straight to the Airlock tunnel."
+    },
+    "airlock": {
+      "images": ["airlock.jpg"],
+      "prompt": "Follow the team from the locker room to the field through concentric illuminated collars. Each ring goes dark behind them. Keep the tunnel clear overhead with no spectator bridge."
+    },
+    "entrance": {
+      "images": ["entrance.jpg", "field.png"],
+      "prompt": "At team introductions the twin boards follow the verified captains out of the tunnel. A glint lights the upper-right edge of the north gate against the bay, then light travels around the roof."
+    },
+    "press": {
+      "images": ["press.jpg"],
+      "prompt": "Frame the lectern from tiered press desks with the side stage entrance visible. The camera platform rises behind the reporters."
+    }
+  }
+}

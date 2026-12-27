@@ -8,6 +8,20 @@ Attach the matching species image as a visual reference. The local roster sprite
 
 Check the individual player’s entry in `characters.json` for a shiny designation. Mossdeep QB George Drampa (p2453, No. 6) has a honey-gold back and neck, cream underside, white mane and indigo eye markings. Use his [shiny color reference](player-references/shiny/780.png) when commissioning a painting and the shiny sprite for his box score.
 
+## Match the venue
+
+Use the site of the play for previews, recaps, features and game artwork in the issue PDF. Check the game's `home` and `neutral` fields. A visitor playing at Mossdeep gets [Mossdeep Bay Stadium](venues/mossdeep/README.md) too. When the Eclipse travel, draw the host's venue. Verify neutral games, relocations and the Indigo Bowl separately.
+
+For a venue in [world.json](world.json), choose the view that matches the camera. For example, this is the northward view for Fortree at Mossdeep in Season 2, Week 12.
+
+```sh
+node scripts/venue-brief.mjs 2-12-mossdeep north content/editions/season-2/week-11.json
+```
+
+Use the article's `previewFor` or `game` ID. The command searches completed and upcoming games in the latest edition unless given another edition file. Before a snapshot exists, use the confirmed site and the same [view list](venues/mossdeep/README.md) directly. If no venue is registered, follow the available evidence for the host.
+
+Append the returned `prompt` to the scene. Inspect and add its `referenced_image_paths` to the species and kit references in ImageGen. Use the venue images for architecture and paint only. Repaint the scene in PSPN's style with the verified cast, lighting and game state. Check the finished crop against the selected angle and field plan, including the end zone and any visible boards.
+
 ## Give the painter a scene
 
 Ask for a fresh, wide watercolor, ink or gouache sports illustration. Name the Pokémon directly. Specify what it is doing, its kit and a single recognizable detail of the setting. Draw the football within reach of the species’ actual anatomy. A ball can sit on the turf beside a player waiting for a carry. Leave enough room for the ears, wings, tail and ball in the published frame.
