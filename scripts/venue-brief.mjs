@@ -12,7 +12,9 @@ export function venueBrief(game, view) {
   // Older Indigo Bowl snapshots assign a home team without a neutral flag.
   if (game.neutral || game.gid?.includes('-indigo-')) return null;
   const venue = venues[game.home];
-  if (!venue || (game.venue && game.venue !== venue.name)) return null;
+  if (!venue) return null;
+  const names = [venue.name, venue.nickname, ...(venue.aliases ?? [])];
+  if (game.venue && !names.includes(game.venue)) return null;
 
   const manifest = path.join(canon, venue.references);
   const { direction, paint, views } = read(manifest);

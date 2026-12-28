@@ -39,6 +39,34 @@ test('special sites do not inherit a nominal home field', () => {
   assert.equal(venueBrief({ ...home, venue: 'Other venue' }, 'north'), null);
 });
 
+test('Rustboro and its visitors share the same field under both local names', () => {
+  const game = { home: 'rustboro', away: 'ecruteak' };
+  const name = 'Devon Corp Field at Rustboro Municipal Stadium';
+  const recap = fromEdition('2-11-rustboro', 'north', 11);
+  assert.equal(recap.venue, name);
+  assert.deepEqual(images(recap), ['north.jpg', 'water-end.png', 'field.png']);
+  for (const venue of [name, 'The Dev', 'The Quarry']) {
+    assert.deepEqual(venueBrief({ ...game, venue }, 'north'), recap);
+  }
+  assert.equal(fromEdition('2-12-mauville', 'north', 11).venue, null);
+  assert.equal(venueBrief({ ...game, venue: 'The Dev', neutral: true }, 'north'), null);
+  assert.equal(venueBrief({ ...game, venue: 'Other venue' }, 'north'), null);
+});
+
+test('Rustboro references resolve, with field paint only in views that show the turf', () => {
+  const canon = path.join(root, 'content/canon');
+  const { venues } = JSON.parse(fs.readFileSync(path.join(canon, 'world.json'), 'utf8'));
+  const { guide, references, referenceDocument } = venues.rustboro;
+  for (const file of [guide, referenceDocument]) assert.ok(fs.statSync(path.join(canon, file)).size > 0);
+  const { views, paint } = JSON.parse(fs.readFileSync(path.join(canon, references), 'utf8'));
+  for (const view of Object.keys(views)) {
+    const brief = venueBrief({ home: 'rustboro' }, view);
+    assert.ok(images(brief).length);
+    assert.equal(brief.prompt.includes(paint), images(brief).includes('field.png'));
+    for (const file of brief.referenced_image_paths) assert.ok(fs.statSync(file).size > 0);
+  }
+});
+
 test('each view has usable images, and off-field views omit turf instructions', () => {
   const folder = path.join(root, 'content/canon/venues/mossdeep');
   const { views, paint } = JSON.parse(fs.readFileSync(path.join(folder, 'views.json'), 'utf8'));

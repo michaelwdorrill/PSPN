@@ -1,0 +1,90 @@
+{
+  "direction": "Paint a fresh PSPN sports illustration. Follow the game brief for Pokémon athletes, uniforms, light and action. Use the book for materials and the model for final geometry. Ignore sample people, scores, clocks and stone counts. Rustboro is a deeply blue-collar mill and quarry town. Show a working municipal ground with shared stands, weathered steel and caged amber lamps. Keep the few visiting fans together high in the southeast corner.",
+  "paint": "Use only the visible field markings. Silver RUSTBORO on dark brown faces the south mill, STONE the north water. A single silver diamond stands alone at the 50. Remove the midfield ripples in the early art. Keep silver trusses along the west sideline and teal waves along the east sideline.",
+  "views": {
+    "north": {
+      "images": ["north.jpg", "water-end.png", "field.png"],
+      "prompt": "Look north from the mill over RUSTBORO toward STONE. Frame the hanging silver diamond above the posts between the legs of the rusty gantry. Put two amber scoreboards on its catwalk. Beyond four low rows, show turquoise water and staggered quarry shelves with shrubs and trees."
+    },
+    "south": {
+      "images": ["south.jpg", "field.png"],
+      "prompt": "From the Water End look south under the crane. STONE is near, RUSTBORO far. Frame the brick mill, stacks and single unmarked home tunnel between the covered stands. Water and boards are behind the camera."
+    },
+    "corner": {
+      "images": ["corner.jpg", "water-end.png", "field.png"],
+      "prompt": "Look across the field from the east stand under open roof trusses. One continuous public tier sweeps from each sideline to the work lights. Cross aisles include wheelchair and companion seating. The gantry frames the pool."
+    },
+    "sideline": {
+      "images": ["sideline.jpg", "water-end.png", "field.png"],
+      "prompt": "Look north at turf level along the west home bench. The first rows sit close behind the bench. White field light reaches the grass, amber work lamps the crowd. Beyond the goal are the hanging diamond and water."
+    },
+    "boards": {
+      "images": ["boards.png"],
+      "prompt": "Two old enamel cabinets with amber bulbs stand on the north catwalk. Left shows RUSTBORO, home score, QTR and TIME. Right shows AWAY, away score, DOWN and TO GO. Keep each label once even at kickoff. Use verified live values or dashes. The suspended diamond is below them."
+    },
+    "field": {
+      "images": ["field.png"],
+      "prompt": "North is right on the field sheet. Rotate the whole plan with the camera. Keep the white numbers and hashes and the small shield in each end zone corner."
+    },
+    "aerial": {
+      "images": ["aerial.jpg", "field.png"],
+      "prompt": "From above the flooded pit look south over the crane, its two cabinets and the low north terrace to the long side roofs and brick mill. The footbridge meets the west crane leg."
+    },
+    "map": {
+      "images": ["map.jpg", "field.png"],
+      "prompt": "In a north-up site view place the low Water End and gantry at top, mill yard at bottom, Slipway west and Haul Road east. Omit book callouts. Rotate the field plan to match."
+    },
+    "slipway": {
+      "images": ["slipway.jpg"],
+      "prompt": "Approach on the amber-lit loading trestle over the flooded quarry. Center SLIPWAY across the walking bridge. A bronze statue of Devon stands by the stadium landing at the west foot of the crane."
+    },
+    "haul-road": {
+      "images": ["haul-road.jpg"],
+      "prompt": "Follow the old truck grade along the east wall, past drill marks and section numbers painted straight onto the rock. A lift connects the rim to the same landing."
+    },
+    "mill-gate": {
+      "images": ["mill-gate.jpg"],
+      "prompt": "Face the dry south entrance beside the haul truck. Follow rails between brick sheds. Set DEVON CORP FIELD above RUSTBORO MUNICIPAL STADIUM. Keep MILL GATE distinct below, and clear every sign of windows and other signs."
+    },
+    "union-hall": {
+      "images": ["union-hall.jpg"],
+      "prompt": "Inside the brick mill, local crews serve lunch under trade banners beside a retired lifting hook. Keep a clear passage between long shared tables."
+    },
+    "wharf": {
+      "images": ["wharf.jpg"],
+      "prompt": "Look along the public granite counter beside the pool. Truss lights reflect in turquoise water. The stalls serve the promenade under its steel canopy."
+    },
+    "rail": {
+      "images": ["rail.jpg"],
+      "prompt": "From the public timber lunch counter at midfield, show fans with hot pies looking through the stand to the field. Include the lower counter for seated fans."
+    },
+    "locker-room": {
+      "images": ["locker-room.jpg"],
+      "prompt": "Inside the south mill, timber benches surround a rough quarry block with a polished top. For the runout the team starts toward the doorway as the hammer blows outside accelerate."
+    },
+    "entrance": {
+      "images": ["entrance.jpg"],
+      "prompt": "Look up the single home stair through close rock walls, steel portals and caged lamps. Keep the tunnel unmarked. The team emerges on the final hammer blow."
+    },
+    "pregame": {
+      "images": ["sideline.jpg", "field.png"],
+      "prompt": "Six selected fans in hard hats bring a rough stone down the west stairs, through the midfield break in the home bench and out to the 50. Once there they chip it with hammers in a rising rhythm. Choose the instant in the brief."
+    },
+    "diamond": {
+      "images": ["diamond.jpg", "boards.png"],
+      "prompt": "Look up from the stands at the suspended silver diamond under the catwalk. It strobes on every Rustboro score, with the light reflected in the pool. Use the model for the two fixed cabinets above."
+    },
+    "victory": {
+      "images": ["victory.jpg", "slots.png"],
+      "prompt": "After a home win the Rustboro MVP brings the engraved stone from midfield to the Wharf. Show the next of 20 numbered openings, west to east, left to right facing the water. Fill only earlier wins this season including road wins, then the new one at placement. Verify the count. The crowd is on its feet."
+    },
+    "press": {
+      "images": ["press.jpg"],
+      "prompt": "Set the press conference in the old south mill with a riveted steel lectern, long worktables and an open aisle for cameras."
+    },
+    "rim": {
+      "images": ["rim.jpg"],
+      "prompt": "From the layered quarry rim at night show one or two fans by a few lamps among shrubs and trees. Look over the dark water to the crane, roofs and amber line of the trestle."
+    }
+  }
+}

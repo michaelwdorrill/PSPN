@@ -28,6 +28,13 @@
       "prompt": "Where a Mossdeep mark is visible, match mossdeep.png in PSPN's painted style. Use a deep plum disk with a fine gold rim. Only the upper right has a warm pink and gold halo and one white lens flare with a fine diagonal tail toward the center. Keep the rest of the disk clear. Omit the old crescent, sun spikes, flames and website badge frame. This reference governs marks on uniforms, signage and field paint even when older examples differ. Keep the host's own field markings at away games."
     }
   },
+  "cities": {
+    "rustboro": {
+      "identity": "Rustboro is a deeply blue-collar quarry and mill town. Money is tight. People take pride in skilled work, looking out for the next shift and keeping the best parts of their municipal stadium open to everyone.",
+      "gameDay": "People meet at the truck between the mill sheds. Local crews take turns serving lunch under their trade banners in Union Hall. Anyone with a ticket can eat a hot pie at the 50. The people who fill the stands also carry the stone and swing the hammers before kickoff.",
+      "coverage": "Let the town come through in the work and the people doing it. Give individuals their own voices. Avoid stock dialect, poverty as spectacle and automatic claims about how the team plays."
+    }
+  },
   "venues": {
     "mossdeep": {
       "name": "Mossdeep Bay Stadium",
@@ -36,6 +43,19 @@
       "location": "Stadium Island, Mossdeep Bay",
       "guide": "venues/mossdeep/README.md",
       "references": "venues/mossdeep/views.json"
+    },
+    "rustboro": {
+      "name": "Devon Corp Field at Rustboro Municipal Stadium",
+      "nickname": "The Dev",
+      "aliases": ["The Quarry"],
+      "design": "The Gantry",
+      "location": "the south shelf of Rustboro’s flooded quarry",
+      "guide": "venues/rustboro/README.md",
+      "references": "venues/rustboro/views.json",
+      "referenceDocument": "venues/rustboro/Rustboro-Stone-The-Gantry.pdf",
+      "pregame": "Six fans carry a rough stone down the west stair to midfield. Their hammer blows quicken as the team leaves the dressing room. The players run out on the last strike.",
+      "afterScore": "The silver diamond suspended above the Water End strobes after every Rustboro score.",
+      "homeVictory": "The Rustboro MVP takes the same stone to the Wharf and fills the next of 20 slots, west to east. Count all prior wins this season, home and away. A loss or tie adds nothing."
     }
   },
   "coaches": {

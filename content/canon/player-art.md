@@ -16,13 +16,15 @@ For every new Mossdeep illustration, including road games, neutral sites, coach 
 
 Use the site of the play for previews, recaps, features and game artwork in the issue PDF. Check the game's `home` and `neutral` fields. A visitor playing at Mossdeep gets [Mossdeep Bay Stadium](venues/mossdeep/README.md) too. When the Eclipse travel, draw the host's venue. Verify neutral games, relocations and the Indigo Bowl separately.
 
+For either team at [Devon Corp Field at Rustboro Municipal Stadium](venues/rustboro/README.md), use the quarry sightlines in [The Gantry](venues/rustboro/Rustboro-Stone-The-Gantry.pdf). Follow the guide for the final field paint, gantry boards and stone ceremonies. Check the season record before showing the victory rail. The shared stands, lunch counter and public rail reflect the town described in `cities.rustboro` in [world.json](world.json).
+
 Run the brief for either team's games. It returns club artwork even when the stadium is unknown. For a venue in [world.json](world.json), choose the view that matches the camera. This is the northward view for Fortree at Mossdeep in Season 2, Week 12.
 
 ```sh
 node scripts/venue-brief.mjs 2-12-mossdeep north content/editions/season-2/week-11.json
 ```
 
-Use the article's `previewFor` or `game` ID. The command searches completed and upcoming games in the latest edition unless given another edition file. Before a snapshot exists, use the confirmed site and the same [view list](venues/mossdeep/README.md) directly. If no venue is registered, follow the available evidence for the host.
+Use the article's `previewFor` or `game` ID. The command searches completed and upcoming games in the latest edition unless given another edition file. Before a snapshot exists, use the confirmed site's view list from [world.json](world.json) directly. If no venue is registered, follow the available evidence for the host.
 
 Append the returned `prompt` to the scene. Inspect and add its `referenced_image_paths` to the species and kit references in ImageGen. Use the venue images for architecture and paint only. Repaint the scene in PSPN's style with the verified cast, lighting and game state. Check the finished crop against the selected angle and field plan, including the end zone and any visible boards.
 
