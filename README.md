@@ -15,6 +15,14 @@ python -m http.server 8080 --directory public
 
 Pushes to main build, validate and deploy the public directory to GitHub Pages. The site also works under a repository path such as /PSPN/. Every article has a permanent HTML address.
 
+## In-season editorial assignments
+
+Run a standalone **Playoff Picture** as postseason places come into reach. Recheck the full remaining schedule, division winners, wild-card order and head-to-head results each week. Include ties and applicable out-of-town combinations, and distinguish a berth from a division, top seed or bye. Retire a scenario once the result settles it.
+
+Give each race a branching flowchart. Start with the club’s own result and walk through any other games it needs in order. End with paired current and projected wild-card matchups for each conference and the writer’s remaining picks for every club. Use the author’s existing panel picks, count each fixture once and apply the league tiebreakers to the final standings.
+
+Team-specific stadium illustrations are on hold pending the publisher’s release. Use original player, coach and supporter scenes with anonymous field or sideline backgrounds across the site, magazine and art proofs.
+
 ## The lasting newsroom record
 
 - content/canon/world.json: league names, coaches, the six writers, public biographies, private writing directions and favorite/rival preferences, and pickProfile upset tendencies.

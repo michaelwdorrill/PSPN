@@ -90,13 +90,59 @@ function renderPlays(g){if(!g.plays)return '<div class="panel"><h3>Play-by-play<
  const groups=[];for(const p of visible){const key=p.drive==null?'special-'+p.id:'drive-'+p.drive;if(groups.at(-1)?.key!==key)groups.push({key,drive:(g.drives||[]).find(d=>d.id===p.drive),plays:[]});groups.at(-1).plays.push(p);}
  return `<section class="panel"><div class="play-controls"><div class="toggle">${[['all','All plays'],['scoring','Scoring'],['turnovers','Turnovers']].map(([id,label])=>`<button data-play-filter="${id}" class="${playFilter===id?'active':''}">${label}</button>`).join('')}</div><label>Quarter <select id="quarter-filter"><option value="all">All</option>${[...new Set(g.plays.map(p=>p.quarter))].map(q=>`<option value="${q}" ${quarterFilter===String(q)?'selected':''}>${q>4?'OT':'Q'+q}</option>`).join('')}</select></label></div><p class="muted">${visible.length} plays · Chronological order</p><div class="play-list">${groups.map(group=>{const d=group.drive,rows=group.plays.map(p=>`<div class="play ${p.scoring?'scoring':''} ${p.turnover?'turnover':''}"><div class="play-clock"><b>${p.quarter>4?'OT':'Q'+p.quarter}</b>${esc(p.clock)}<small>${esc(p.situation||'')}</small></div><div><p>${esc(p.text)}</p>${p.score?`<div class="play-score">${Object.entries(p.score).map(([k,v])=>`${esc(T(k)?.abbr||k)} <b>${v}</b>`).join(' <span>–</span> ')}</div>`:''}</div></div>`).join('');return d?`<details class="drive" open><summary>${d.team?logo(d.team):''}<strong>${esc(T(d.team)?.abbr||'')}</strong><b>${esc(d.result)}</b><span>${d.playCount} plays · ${d.yards} yards · ${esc(d.duration)}</span></summary>${rows}</details>`:rows;}).join('')}</div></section>`;}
 function renderTeamStats(g){if(!g.teamStats)return '<div class="panel"><h3>Team stats</h3><p>The full game report will follow.</p></div>';return `<section class="panel"><h3>Team statistics</h3>${g.honors?`<p class="muted">Players of the game · Offense <b>${esc(g.honors.offense)}</b> · Defense <b>${esc(g.honors.defense)}</b></p>`:''}<div class="team-stats-header"><span>${logo(g.away)}${esc(T(g.away).abbr)}</span><span>${logo(g.home)}${esc(T(g.home).abbr)}</span></div><div class="team-stats">${g.teamStats.map(s=>{const a=parseFloat(s.away),h=parseFloat(s.home),total=a+h,ratio=Number.isFinite(total)&&total>0?Math.max(0,Math.min(100,100*a/total)):50;return `<div class="comparison"><div><b>${esc(s.away)}</b><span>${esc(s.label)}</span><b>${esc(s.home)}</b></div><div class="comparison-bar"><i style="width:${ratio}%;background:${T(g.away).colors[0]}"></i><i style="width:${100-ratio}%;background:${T(g.home).colors[0]}"></i></div></div>`;}).join('')}</div></section>`;}
+function playoffBoard(block) {
+  const conf = feed.conferences.find(c => c.key === block.conference);
+  const current = edition.playoffSeeds[conf.key];
+  const rows = new Map(block.rows.map(row => [row.team, row]));
+  const city = key => esc(T(key).name.slice(0, T(key).name.lastIndexOf(' ')));
+  const entry = (key, seed, projected) => {
+    const record = projected ? rows.get(key) : edition.standings.find(r => r.key === key);
+    const role = seed === 1 ? 'Bye' : seed <= 4 ? 'Home' : 'Away';
+    return `<div class="field-team"><b>${seed}</b>${logo(key)}<strong>${city(key)}</strong>
+      <span>${rec(record)}</span><small>${role}</small></div>`;
+  };
+  function field(seeds, projected) {
+    const last = block.firstWeek + block.rows[0].games.length - 1;
+    const label = projected ? `Projected after Week ${last}` : `Through Week ${block.firstWeek - 1}`;
+    const pairs = [[1], [7,2], [6,3], [5,4]];
+    return `<div class="field-half"><div class="field-label">${label}</div>
+      ${pairs.map(pair => `<div class="field-match">${pair.map(n => entry(seeds[n-1], n, projected)).join('')}</div>`).join('')}
+      </div>`;
+  }
+  function gameCell(game) {
+    if (!game) return '<td><span class="idle">Bye</span></td>';
+    const opponent = T(game.opponent);
+    const pick = game.win ? 'W' : 'L';
+    const label = [game.win ? 'Win' : 'Loss', game.home ? 'vs.' : 'at', opponent.name].join(' ');
+    return `<td><span class="pick-${pick}" title="${esc(label)}" aria-label="${esc(label)}">
+      <b>${pick}</b>${game.home ? '' : '@'}${esc(opponent.abbr)}</span></td>`;
+  }
+  const schedule = block.rows.map(row => {
+    const start = edition.standings.find(r => r.key === row.team);
+    return `<tr><th scope="row">${logo(row.team)}${city(row.team)}</th><td>${rec(start)}</td>
+      ${row.games.map(gameCell).join('')}<td>${rec(row)}</td></tr>`;
+  }).join('');
+  const weeks = block.rows[0].games.map((_, i) => `<th scope="col">${block.firstWeek+i}</th>`).join('');
+  return `<figure class="post-board">
+    <figcaption><strong>${esc(conf.name)}</strong><span>Wild-card weekend</span></figcaption>
+    <div class="field-pair">${field(current, false)}${field(block.forecast, true)}</div>
+    <div class="field-key">No. 1 rests. Each pair shows the visitor above the host.</div>
+    <div class="run-title"><strong>How they finish</strong><span>W win &nbsp; L loss &nbsp; @ away</span></div>
+    <table aria-label="${esc(conf.name)} predictions by week">
+      <thead><tr><th scope="col">Team</th><th scope="col">Now</th>${weeks}<th scope="col">Final</th></tr></thead>
+      <tbody>${schedule}</tbody>
+    </table></figure>`;
+}
+
 function articleBody(a){const jump=(a.id==='feature-staff-brackets-s1-w18'||a.body.filter(b=>b.type==='h2').length>=12)?`<nav class="article-jump" aria-label="Jump to an article section">${a.body.flatMap((b,i)=>b.type==='h2'?[`<a href="${articleUrl(a)}#section-${i}">${esc(b.text.split(' — ')[0])}</a>`]:[]).join(' · ')}</nav>`:'';return `<div class="prose">${jump}${a.body.map((b,i)=>{
+ if(b.type==='playoffBoard')return playoffBoard(b);
  if(b.type==='figure'&&b.expand)return `<figure class="article-figure"><a href="${esc(b.src)}" aria-label="Open full-size chart"><img src="${esc(b.src)}" alt="${esc(b.alt)}" loading="lazy"></a><figcaption>${esc(b.caption)}</figcaption></figure>`;
  if(b.type==='figure')return `<figure class="article-figure"><img src="${esc(b.src)}" alt="${esc(b.alt)}" loading="lazy" decoding="async">${b.caption?`<figcaption>${esc(b.caption)}</figcaption>`:''}</figure>`;
  if(b.type==='table')return `<section class="article-data" aria-label="${esc(b.title)}"><h2>${esc(b.title)}</h2>${b.description?`<p>${esc(b.description)}</p>`:''}<table><thead><tr>${b.columns.map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.cells.map((c,i)=>`<td data-label="${esc(b.columns[i])}">${i===0&&r.team?logo(r.team):''}${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`;
  if(b.type==='flowchart'&&b.nodes){
   const root=b.nodes.find(n=>!b.edges.some(e=>e.to===n.id));
-  const branch=(id,label='')=>{const n=b.nodes.find(n=>n.id===id),edges=b.edges.filter(e=>e.from===id);return `<li>${label?`<span class="branch-label">${esc(label)}</span>`:''}<div class="branch-card flow-${esc(n.tone)}"><b>${esc(n.label)}</b><span>${esc(n.text)}</span></div>${edges.length?`<ul>${edges.map(e=>branch(e.to,e.label)).join('')}</ul>`:''}</li>`;};
+  const branch=(id,label='')=>{const n=b.nodes.find(n=>n.id===id),edges=b.edges.filter(e=>e.from===id);return `<li>${label?`<span class="branch-label">${esc(label)}</span>`:''}<div class="${b.team?'post-node':'branch-card'} flow-${esc(n.tone)}"><b>${esc(n.label)}</b><span>${esc(n.text)}</span></div>${edges.length?`<ul>${edges.map(e=>branch(e.to,e.label)).join('')}</ul>`:''}</li>`;};
+  if(b.team)return `<figure class="post-tree"><figcaption>${logo(b.team)}<strong>${esc(b.title)}</strong></figcaption><ul class="branch-root">${branch(root.id)}</ul></figure>`;
   return `<figure class="article-flow article-tree"><figcaption><strong>${esc(b.title)}</strong>${b.description?`<span>${esc(b.description)}</span>`:''}</figcaption><ul class="branch-root">${branch(root.id)}</ul></figure>`;
  }
  if(b.type==='flowchart')return `<figure class="article-flow"><figcaption><strong>${esc(b.title)}</strong>${b.description?`<span>${esc(b.description)}</span>`:''}</figcaption><ol>${b.steps.map(s=>`<li class="flow-${esc(s.tone||'neutral')}"><b>${esc(s.label)}</b><span>${esc(s.text)}</span></li>`).join('')}</ol></figure>`;
