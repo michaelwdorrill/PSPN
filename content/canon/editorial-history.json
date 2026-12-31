@@ -4065,6 +4065,143 @@
           "team": "snowpoint"
         }
       ]
+    },
+    {
+      "key": "s2-w13",
+      "season": 2,
+      "week": 13,
+      "focus": "HB",
+      "powerTheme": "Power rankings | The price of a bad afternoon",
+      "rankings": [
+        {
+          "rank": 1,
+          "team": "mossdeep"
+        },
+        {
+          "rank": 2,
+          "team": "saffron"
+        },
+        {
+          "rank": 3,
+          "team": "goldenrod"
+        },
+        {
+          "rank": 4,
+          "team": "sunyshore"
+        },
+        {
+          "rank": 5,
+          "team": "rustboro"
+        },
+        {
+          "rank": 6,
+          "team": "blackthorn"
+        },
+        {
+          "rank": 7,
+          "team": "ecruteak"
+        },
+        {
+          "rank": 8,
+          "team": "canalave"
+        },
+        {
+          "rank": 9,
+          "team": "cinnabar"
+        },
+        {
+          "rank": 10,
+          "team": "cianwood"
+        },
+        {
+          "rank": 11,
+          "team": "fortree"
+        },
+        {
+          "rank": 12,
+          "team": "cerulean"
+        },
+        {
+          "rank": 13,
+          "team": "vermilion"
+        },
+        {
+          "rank": 14,
+          "team": "eterna"
+        },
+        {
+          "rank": 15,
+          "team": "olivine"
+        },
+        {
+          "rank": 16,
+          "team": "azalea"
+        },
+        {
+          "rank": 17,
+          "team": "mauville"
+        },
+        {
+          "rank": 18,
+          "team": "hearthome"
+        },
+        {
+          "rank": 19,
+          "team": "oreburgh"
+        },
+        {
+          "rank": 20,
+          "team": "veilstone"
+        },
+        {
+          "rank": 21,
+          "team": "lavaridge"
+        },
+        {
+          "rank": 22,
+          "team": "pewter"
+        },
+        {
+          "rank": 23,
+          "team": "sootopolis"
+        },
+        {
+          "rank": 24,
+          "team": "dewford"
+        },
+        {
+          "rank": 25,
+          "team": "petalburg"
+        },
+        {
+          "rank": 26,
+          "team": "mahogany"
+        },
+        {
+          "rank": 27,
+          "team": "snowpoint"
+        },
+        {
+          "rank": 28,
+          "team": "viridian"
+        },
+        {
+          "rank": 29,
+          "team": "celadon"
+        },
+        {
+          "rank": 30,
+          "team": "pastoria"
+        },
+        {
+          "rank": 31,
+          "team": "violet"
+        },
+        {
+          "rank": 32,
+          "team": "fuchsia"
+        }
+      ]
     }
   ]
 }
